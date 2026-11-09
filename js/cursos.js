@@ -12,8 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
         cabecera.setAttribute('role', 'button');
         cabecera.setAttribute('tabindex', '0');
         cabecera.setAttribute('aria-controls', listaId);
-        cabecera.setAttribute('aria-expanded', 'false');
-        modulo.classList.remove('modulo-abierto');
+        cabecera.setAttribute('aria-expanded', String(modulo.classList.contains('modulo-abierto')));
 
         const alternarBloque = () => {
             const estabaAbierto = modulo.classList.contains('modulo-abierto');

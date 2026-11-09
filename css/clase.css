@@ -14,8 +14,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--texto); background: var(--fondo); font-family: Inter, Arial, sans-serif; line-height: 1.65; }
+html { scroll-behavior: smooth; scroll-padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+body { margin: 0; padding-bottom: calc(6rem + env(safe-area-inset-bottom)); color: var(--texto); background: var(--fondo); font-family: Inter, Arial, sans-serif; line-height: 1.65; }
 a { color: inherit; text-decoration: none; }
 button, textarea, input { font: inherit; }
 .contenedor { width: min(calc(100% - 40px), var(--ancho)); margin-inline: auto; }
@@ -101,6 +101,42 @@ button, textarea, input { font: inherit; }
 
 .pie { color: rgba(255,255,255,.68); background: var(--carbon); }
 .pie .contenedor { min-height: 90px; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: .78rem; }
+
+.barra-clases {
+    position: fixed;
+    z-index: 10;
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px;
+    border: 1px solid #eeeae8;
+    border-radius: 999px;
+    background: var(--blanco);
+    box-shadow: 0 8px 26px #342f3020;
+    white-space: nowrap;
+}
+
+.barra-clases a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding-inline: clamp(7px, 3vw, 18px);
+    border-radius: 999px;
+    font-size: clamp(.69rem, 3vw, .82rem);
+    font-weight: 700;
+}
+
+.barra-clases a:hover { background: #f2efed; }
+.barra-clases a:focus-visible { outline: 2px solid #924038; outline-offset: 2px; }
+.barra-clases span { font-size: 1.22em; line-height: 1; }
+.barra-clases .barra-volver { color: #535d6d; }
+.barra-clases .barra-siguiente { color: var(--blanco); background: #c4372f; box-shadow: 0 2px 8px #c4372f55; }
+.barra-clases .barra-siguiente:hover { background: #a92e28; }
 
 @media (max-width: 850px) {
     .encabezado-grid { grid-template-columns: 1fr; align-items: start; gap: 22px; }
