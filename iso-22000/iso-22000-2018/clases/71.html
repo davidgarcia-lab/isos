@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica los criterios del apartado 8.9.4.2 del SGIA para evaluar si un lote puede liberarse.">
+    <title>Clase 71 · 8.9.4.2 Evaluación para la liberación | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+</head>
+
+<body>
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html">Normas ISOS</a>
+            <nav>
+                <a href="../curso-iso-22000-2018.html#capitulo-8">Plan de estudios</a>
+                <a class="inicio" href="../../../index.html">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">ISO 22000:2018 <span>/</span> Bloque 5 <span>/</span> Clase 71</p>
+        <h1>8.9.4.2 Evaluación para la liberación</h1>
+        <p class="resumen">Aplica los criterios del apartado 8.9.4.2 del SGIA para evaluar si un lote puede liberarse.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Cada lote afectado debe evaluarse.</li>
+                    <li>Un lote afectado por incumplir el límite de un PCC se trata como no liberable.</li>
+                    <li>El lote afectado por una falla de PPRO exige evidencia específica para liberarse.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para evaluar si un lote puede liberarse.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión y definir cómo comprobarla.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto de ISO veintidós mil en acción.</p>
+                </header>
+                <iframe title="Audio del apartado 8.9.4.2 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/5X7alidgshPD8H2yEswvpy" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, querida comunidad de inocuidad alimentaria! Sean bienvenidos a otro episodio de “ISO veintidós mil en acción”, el podcast donde tomamos los requisitos de la ISO 22000:2018 y los convertimos en conversaciones entendibles, aplicables… ¡y claro, llenas de buena energía! Hoy seguimos en el apartado 8.9, avanzando hacia un requisito absolutamente crucial: <strong>8.9.4.2 Evaluación para la liberación</strong>.</p>
+                <p>Así es. Este requisito es uno de esos que define si un producto afectado puede o no puede volver a entrar al flujo comercial. Se trata de una evaluación técnica, rigurosa y cuidadosamente documentada. Así que, como siempre, vamos a leerlo textualmente antes de explicarlo.</p>
+                <p><em>“Cada lote de productos afectados por la no conformidad debe ser evaluado.”</em></p>
+                <p><em>“Los productos afectados por incumplimiento, al no mantenerse dentro de los límites críticos de los PCC, no deben liberarse sino que deben ser tratados de acuerdo con el apartado 8.9.4.3.”</em></p>
+                <p><em>“Los productos afectados por incumplimiento del criterio de acción para los PPRO solamente deben ser liberados como inocuos, cuando alguna de las condiciones siguientes se aplica:</em></p>
+                <p>a) <em>otra evidencia aparte del sistema de seguimiento demuestra que las medidas de control han sido eficaces;</em></p>
+                <p>b) <em>la evidencia muestra que el efecto combinado de las medidas de control para ese producto en particular cumple con el desempeño previsto (es decir, niveles aceptables identificados);</em></p>
+                <p>c) <em>los resultados del muestreo, análisis y/o de otras actividades de verificación demuestran que los productos afectados son conformes con los niveles aceptables identificados para los peligros relacionados con la inocuidad de los alimentos en cuestión.”</em></p>
+                <p><em>“Los resultados de la evaluación de la liberación de productos deben conservarse como información documentada.”</em></p>
+                <p>¡Excelente! Ahora vamos con la explicación. Este requisito divide claramente dos situaciones:</p>
+                <p>1. <strong>Incumplimiento en PCC</strong><br>
+2. <strong>Incumplimiento en PPRO</strong></p>
+                <p>En los <strong>PCC</strong>, la norma es contundente: si se incumple un límite crítico, el producto <strong>no puede liberarse</strong>, punto. Este producto debe tratarse como potencialmente no inocuo y gestionarse según 8.9.4.3, es decir, destinarse a reproceso, análisis o descarte dependiendo de lo que se determine técnicamente.</p>
+                <p>En cambio, cuando hay un incumplimiento en un <strong>PPRO</strong>, sí existe la posibilidad de liberar el producto siempre y cuando se pueda demostrar —con evidencia sólida— que aún cumple con los niveles aceptables de inocuidad. Aquí entran las tres opciones que la norma menciona.</p>
+                <p>Vamos con la primera:</p>
+                <p><strong>a) Otra evidencia aparte del sistema de seguimiento demuestra que las medidas de control han sido eficaces.</strong></p>
+                <p>Esto significa que, aunque el monitoreo directo del PPRO no se cumplió, hay evidencia adicional que confirma que la inocuidad del producto no se comprometió.</p>
+                <p>Ejemplo:</p>
+                <p>El monitoreo manual de higiene de superficies no se registró en un turno, pero el laboratorio interno demuestra que las muestras ambientales están dentro de límites aceptables.</p>
+                <p>La segunda opción:</p>
+                <p><strong>b) El efecto combinado de las medidas de control cumple con el desempeño previsto.</strong></p>
+                <p>Aquí evalúas el sistema como un todo: aunque un control falló, otros controles actúan como barrera suficiente.</p>
+                <p>Ejemplo:</p>
+                <p>En una línea de producción, falla una verificación visual de sellado, pero:</p>
+                <p>– el detector de fugas está operativo,</p>
+                <p>– la prueba de vacío se realizó correctamente,</p>
+                <p>– los resultados de integridad del empaque siguen siendo conformes.</p>
+                <p>La tercera opción:</p>
+                <p><strong>c) Muestreo, análisis u otras actividades de verificación demuestran que el producto es conforme.</strong></p>
+                <p>Este es el camino más común: tomar muestras representativas del lote, analizar peligros relevantes y demostrar científicamente que el producto cumple con los niveles aceptables.</p>
+                <p>Ejemplo real:</p>
+                <p>Un PPRO de concentración de desinfectante en lavado de vegetales fue incumplido. El lote se retiene y se realizan análisis microbiológicos:</p>
+                <p>– aerobios mesófilos dentro de límites,</p>
+                <p>– ausencia de <em>Salmonella</em>,</p>
+                <p>– E. coli por debajo del límite legal.</p>
+                <p>Resultado: lote liberado con evidencia documental.</p>
+                <p>Y, por supuesto, la norma remata: <strong>todo debe documentarse</strong>. Esto incluye:</p>
+                <p>– la decisión técnica,</p>
+                <p>– los responsables,</p>
+                <p>– los resultados de muestreo,</p>
+                <p>– la justificación,</p>
+                <p>– la liberación o no liberación del lote.</p>
+                <p>Consejo para implementación eficaz:</p>
+                <p>– Definan criterios claros de muestreo para liberación de productos retenidos.</p>
+                <p>– Capaciten al equipo para interpretar resultados microbiológicos o fisicoquímicos.</p>
+                <p>– Utilicen matrices de decisión para evitar subjetividad.</p>
+                <p>– Mantengan comunicación estrecha entre calidad, producción y laboratorio.</p>
+                <p>Nota importante:</p>
+                <p>Los auditores siempre revisan dos cosas:</p>
+                <p>1. ¿La evidencia presentada justifica realmente la liberación?<br>
+2. ¿La organización tomó la decisión basada en criterios técnicos y no comerciales?</p>
+                <p>El requisito protege al consumidor, no al inventario.</p>
+                <p>Y para cerrar con una reflexión inspiradora:</p>
+                <p><em>“Liberar un producto es liberar confianza; asegúrate de que la evidencia sea más sólida que la duda.”</em></p>
+                <p>¡Gracias por acompañarnos en este episodio de “ISO veintidós mil en acción”! Nos vemos en el próximo capítulo, donde seguiremos llevando la inocuidad a otro nivel.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Evaluar si un lote puede liberarse</h3>
+                <p>Se comparan dos lotes, uno afectado por un PCC y otro por un PPRO.</p>
+                <ol>
+                    <li>Contrasta las dos decisiones e indica qué evidencia revisarías para el lote del PPRO.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Qué se evalúa ante una no conformidad?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo el lote de mayor tamaño.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Únicamente el primer lote del turno.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Cada lote afectado.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué tratamiento recibe el lote afectado por un límite crítico de PCC incumplido?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> No se libera y se trata conforme al apartado de disposición.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Se libera si el operador firma el registro.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Se libera si otro lote de la jornada fue conforme.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Cuándo puede liberarse un lote afectado por un PPRO?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Cuando la desviación fue breve sin examinar sus efectos.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Cuando la evidencia exigida demuestra control o cumplimiento de niveles aceptables.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Cuando hay presión por despachar.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué evidencia puede apoyar la evaluación de un PPRO?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Solo el calendario de entregas.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Una inspección administrativa sin evaluar el peligro.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Mediciones, muestreo u otra evidencia de que los controles lograron el desempeño previsto.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Por qué importa distinguir PCC y PPRO?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Las reglas de liberación tras un incumplimiento son diferentes.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Ambos se liberan con idéntico procedimiento sin evidencia.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> El tipo de control determina el precio.</label>
+                    </fieldset>
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-22000-2018.html#capitulo-8"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="70.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="72.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

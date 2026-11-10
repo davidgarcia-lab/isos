@@ -1,6 +1,12 @@
 // Acordeón de bloques del plan de estudios.
 document.addEventListener('DOMContentLoaded', () => {
     const modulos = document.querySelectorAll('.modulo');
+    const destino = document.getElementById(window.location.hash.slice(1));
+    const moduloDestino = destino?.closest('.modulo');
+
+    if (moduloDestino) {
+        modulos.forEach(modulo => modulo.classList.toggle('modulo-abierto', modulo === moduloDestino));
+    }
 
     modulos.forEach((modulo, index) => {
         const cabecera = modulo.querySelector('.modulo-cabecera');

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica los criterios del apartado 8.9.2.2 del SGIA para tratar el producto tras la falla de un PCC.">
+    <title>Clase 66 · 8.9.2.2 Correcciones | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+</head>
+
+<body>
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html">Normas ISOS</a>
+            <nav>
+                <a href="../curso-iso-22000-2018.html#capitulo-8">Plan de estudios</a>
+                <a class="inicio" href="../../../index.html">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">ISO 22000:2018 <span>/</span> Bloque 5 <span>/</span> Clase 66</p>
+        <h1>8.9.2.2 Correcciones</h1>
+        <p class="resumen">Aplica los criterios del apartado 8.9.2.2 del SGIA para tratar el producto tras la falla de un PCC.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Un límite crítico incumplido implica pérdida de control en un PCC.</li>
+                    <li>El producto afectado se trata como potencialmente no inocuo.</li>
+                    <li>El manejo posterior sigue las reglas del apartado 8.9.4.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para tratar el producto tras la falla de un PCC.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión y definir cómo comprobarla.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto de ISO veintidós mil en acción.</p>
+                </header>
+                <iframe title="Audio del apartado 8.9.2.2 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/61Wtrjfbhi7J6yR023qvX4" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, queridos guardianes de la inocuidad! Bienvenidos a un nuevo episodio de “ISO veintidós mil en acción”, el espacio donde cada requisito de la ISO 22000:2018 cobra vida con ejemplos reales, buena vibra y mucha claridad técnica. Hoy seguimos avanzando en el capítulo 8, y toca hablar de un requisito tan corto como contundente: el <strong>8.9.2.2</strong>.</p>
+                <p>Exacto. Porque aunque sean pocas líneas, este requisito es una bomba de precisión en el control del producto potencialmente inseguro. Así que, como siempre, vamos a leerlo textualmente antes de explicarlo.</p>
+                <p><em>“8.9.2.2 Cuando no se cumplan los límites críticos en los PCC, los productos afectados deben identificarse y manipularse como productos potencialmente no inocuos (véase 8.9.4).”</em></p>
+                <p>Y aunque parece sencillo, aquí hay un mensaje poderosísimo: <strong>si falla un PCC, el producto deja de ser confiable</strong>. No es tal vez, no es posiblemente… es potencialmente no inocuo, y eso basta para activar un protocolo estricto.</p>
+                <p>Vamos a explicarlo de forma clara. En un PCC (Punto Crítico de Control), los límites críticos están diseñados para garantizar el control absoluto del peligro significativo. Por ejemplo, temperatura de cocción, nivel de pH, concentración de cloro, tiempo de pasteurización… Si ese límite crítico no se cumple, se pierde la garantía de inocuidad.</p>
+                <p>Y por eso la norma exige que ese producto se identifique de inmediato. Nada de dejarlo mezclado en producción, nada de “ya vemos luego”, nada de “a lo mejor está bien”. Identificar es asegurar que ese producto no se confunda, no se manipule como si fuera apto y no se escape por error.</p>
+                <p>Ejemplo práctico:</p>
+                <p>Tienes un PCC de pasteurización a 72 °C por 15 segundos. El registro automático muestra que durante 2 minutos la temperatura bajó a 68 °C. Todo producto que pasó por ese lapso debe considerarse potencialmente no inocuo. ¿Por qué? Porque no cumplió un proceso que garantiza la eliminación del patógeno objetivo, como <em>Salmonella</em> o <em>Listeria</em>.</p>
+                <p>Y manipularlo como producto potencialmente no inocuo significa:</p>
+                <p>– <strong>Retenerlo físicamente</strong> (zona de cuarentena o estantería marcada).</p>
+                <p>– <strong>Bloquearlo digitalmente</strong> en el sistema de inventario.</p>
+                <p>– <strong>Restringir cualquier uso</strong>, excepto análisis o acciones de reproceso autorizado.</p>
+                <p>– <strong>Protegerlo del contacto con producto inocuo</strong>, para evitar contaminación cruzada.</p>
+                <p>Y la norma menciona “véase 8.9.4” porque esa sección trata sobre el manejo del producto potencialmente no inocuo, la evaluación para su disposición final y el destino permitido: reproceso, reclasificación, destrucción, etc.</p>
+                <p>Consejo para una implementación eficaz:</p>
+                <p>– Mantengan un <strong>procedimiento claro y entrenado</strong> para el manejo del producto cuando un PCC falla.</p>
+                <p>– Usen sistemas visuales robustos: etiquetas de color, cintas, zonas separadas.</p>
+                <p>– Entrenen al personal para detectar desviaciones en tiempo real.</p>
+                <p>– Asegúrense de que nadie pueda liberar producto desde sistemas digitales sin la aprobación del responsable de inocuidad.</p>
+                <p>Nota importante: una desviación en un PCC representa el mayor nivel de riesgo dentro de un sistema basado en HACCP. De hecho, en auditorías esto suele ser un foco crítico. La organización debe demostrar que la retención se hace de manera inmediata y controlada.</p>
+                <p>Otro ejemplo rápido:</p>
+                <p>Si el PCC es la detección de metales y la máquina rechaza productos repetidamente por sensibilidad incorrecta, cualquier producto que haya salido sin pasar adecuadamente el control debe tratarse como potencialmente no inocuo. Incluso si se ve “normal”.</p>
+                <p>Porque en inocuidad, la apariencia no garantiza seguridad. Solo el cumplimiento del límite crítico lo hace.</p>
+                <p>Y para cerrar como se debe, aquí va una frase que resume este requisito:</p>
+                <p><em>“Cuando un PCC falla, no dudes: protege el producto como si fuera un riesgo, porque la inocuidad no admite suposiciones.”</em></p>
+                <p>¡Gracias por acompañarnos! Nos escuchamos en el próximo episodio de “ISO veintidós mil en acción”. ¡Aseguren procesos, aseguren confianza!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Tratar el producto tras la falla de un PCC</h3>
+                <p>Un PCC registra un resultado fuera del límite crítico.</p>
+                <ol>
+                    <li>Delimita qué producto apartarías y qué información dejarías para decidir su destino.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Cómo se trata inicialmente el producto afectado?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Como producto potencialmente no inocuo.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Como conforme si no hay quejas.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Como producto con una falla solo administrativa.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué determina ese tratamiento?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> La duración del turno.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> El incumplimiento del límite crítico del PCC.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> La existencia de otra orden de compra.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué medida evita una salida involuntaria?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Cambiar de envase sin actualizar el registro.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Mezclarlo con producto del turno anterior.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Identificar y mantener controlado el producto afectado.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué apartado orienta su manejo posterior?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> El manejo de productos potencialmente no inocuos del apartado 8.9.4.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> La determinación del contexto del apartado 4.1.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> La competencia del apartado 7.2.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué justifica actuar aunque no se haya confirmado un daño?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> La inexistencia de reclamos prueba un daño.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> La pérdida de control en el PCC obliga a gestionar el producto afectado como potencialmente no inocuo.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> El incumplimiento solo afecta el diseño del registro.</label>
+                    </fieldset>
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-22000-2018.html#capitulo-8"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="65.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="67.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>
