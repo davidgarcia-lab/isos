@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.7.1 de ISO/IEC 17025:2017 para dar seguimiento a la validez de resultados.">
+    <title>Clase 79 · 7.7.1 Aseguramiento de la validez de los resultados | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 79</p>
+        <h1>7.7.1 Aseguramiento de la validez de los resultados</h1>
+        <p class="resumen">Aplica el apartado 7.7.1 de ISO/IEC 17025:2017 para dar seguimiento a la validez de resultados.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>El seguimiento busca evidencia de validez.</li>
+                    <li>Los datos se registran para detectar tendencias.</li>
+                    <li>Los controles pertinentes se planifican y revisan.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para dar seguimiento a la validez de resultados.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”, el espacio donde la norma ISO 17025 se vuelve tan cercana que casi quiere tomar café con nosotros. Hoy nos adentramos en uno de los requisitos más críticos del capítulo 7: <strong>el 7.7, Aseguramiento de la validez de los resultados</strong>, específicamente el <strong>7.7.1</strong>. Prepárense porque este requisito es el corazón del control continuo en el laboratorio.</p>
+                <p>Así es. Sin el 7.7.1, podríamos entregar resultados “bonitos”, pero no necesariamente válidos. Y eso, colegas, ¡no lo permite la ISO 17025! Vamos a leer textualmente el requisito 7.7.1, identifiquémoslo claramente y empecemos la aventura.</p>
+                <p>────────────────────────</p>
+                <p><strong>│ REQUISITO 7.7.1</strong></p>
+                <p>“El laboratorio debe contar con un procedimiento para hacer el seguimiento de la validez de los resultados. Los datos resultantes se deben registrar de manera que las tendencias sean detectables y cuando sea posible, se deben aplicar técnicas estadísticas para la revisión de los resultados. Este seguimiento se debe planificar y revisar y debe incluir, cuando sea apropiado, pero sin limitarse a:</p>
+                <p>a) uso de materiales de referencia o materiales de control de calidad;</p>
+                <p>b) uso de instrumentos alternativos que han sido calibrados para obtener resultados trazables;</p>
+                <p>c) comprobaciones funcionales del equipamiento de ensayo y de medición;</p>
+                <p>d) uso de patrones de verificación o patrones de trabajo con gráficos de control, cuando sea aplicable;</p>
+                <p>e) comprobaciones intermedias en los equipos de medición;</p>
+                <p>f) repetición del ensayo o calibración utilizando los mismos métodos o métodos diferentes;</p>
+                <p>g) reeensayo o recalibración de los ítems conservados;</p>
+                <p>h) correlación de resultados para diferentes características de un ítem;</p>
+                <p>i) revisión de los resultados informados;</p>
+                <p>j) comparaciones intralaboratorio;</p>
+                <p>k) ensayos de muestras ciegas.”</p>
+                <p>────────────────────────</p>
+                <p>¡Qué belleza de requisito! Es como un buffet de herramientas de aseguramiento. En resumen, la norma nos dice: “No basta con trabajar bien, debes demostrar continuamente que tus resultados siguen siendo confiables”.</p>
+                <p>Exacto. Vamos a comentarlo técnicamente. Este requisito exige que <strong>todo laboratorio tenga un sistema proactivo</strong>, no reactivo. El objetivo es detectar desviaciones antes de que afecten al cliente.</p>
+                <p>Por ejemplo, inciso <strong>a)</strong>: usar materiales de referencia. Esto es oro puro para laboratorios de ensayo químico. Si cada semana analizas un CRM de concentración conocida, puedes ver si tu método empieza a desviarse.</p>
+                <p>Y el inciso <strong>d)</strong>, uno de mis favoritos: patrones de trabajo con gráficos de control. Un laboratorio de calibración puede usar un bloque patrón o una pesa certificada y monitorear, mediante un gráfico tipo Shewhart, si sus mediciones se mantienen dentro de los límites esperados.</p>
+                <p>También está el inciso <strong>f)</strong>: repetición del ensayo. Esto es muy útil cuando sospechas de un resultado extraño. Imagínate un laboratorio microbiológico que obtiene un conteo atípico; repetir con el mismo método les ayuda a validar si el resultado fue real o hubo una falla operativa.</p>
+                <p>Y no olvidemos los <strong>ensayos de muestras ciegas</strong>, inciso <strong>k)</strong>. ¡Una herramienta poderosísima! Un supervisor envía una muestra al analista sin decirle quién la preparó ni su concentración real. Es como un examen sorpresa, pero sin traumas escolares. Sirve para evaluar competencia y robustez del proceso.</p>
+                <p>Consejos de implementación:</p>
+                <p>✔ Define un plan anual de aseguramiento. No lo improvises.</p>
+                <p>✔ Usa herramientas estadísticas simples pero útiles: gráficos de control, medias móviles, z-score.</p>
+                <p>✔ Documenta absolutamente todo: tendencias, desviaciones, acciones tomadas.</p>
+                <p>✔ Y sobre todo: involucra al personal. El aseguramiento no es del jefe de calidad, es del laboratorio entero.</p>
+                <p>Ejemplo práctico: un laboratorio de análisis de agua programa cada lunes la medición de un estándar de DBO. Cada mes genera un gráfico de control, y cuando observa una tendencia ascendente, revisa la incubadora, detecta que la temperatura está variando y corrige antes de afectar resultados de clientes. ¡Eso es ISO 17025 en acción!</p>
+                <p>Para cerrar este episodio, les dejamos una frase que captura el espíritu del requisito: <strong>“La calidad no se verifica al final; se cultiva todos los días.”</strong></p>
+                <p>Gracias por acompañarnos, comunidad de la calidad. ¡Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Dar seguimiento a la validez de resultados</h3>
+                <p>El laboratorio quiere detectar derivas antes de liberar informes.</p>
+                <ol>
+                    <li>Propón un control que permita detectar deriva y un criterio de actuación.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="b">
+                        <legend>1. ¿Qué debe establecer?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo un calendario de informes.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Un procedimiento de seguimiento de la validez.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Una encuesta comercial.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>2. ¿Cómo se registran los datos?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Como observaciones aisladas imposibles de comparar.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Solo como número de mediciones.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> De modo que puedan detectarse tendencias.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>3. ¿Qué se usa cuando es posible?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Técnicas estadísticas para revisar resultados.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Criterios elegidos después de ver el resultado.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Solo observación informal.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>4. ¿Qué medida puede apoyar el seguimiento?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Reemplazar el informe por una factura.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Materiales de referencia, comprobaciones o repeticiones pertinentes.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Cambiar siempre el método.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>5. ¿Qué diferencia detectar deriva de corregirla?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Detectarla restablece el control automáticamente.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Corregirla hace innecesario registrar datos.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> El seguimiento aporta evidencia para decidir cómo actuar.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="78.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="80.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

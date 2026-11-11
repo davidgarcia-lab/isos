@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.7.3 de ISO/IEC 17025:2017 para analizar seguimiento y actuar ante desviaciones.">
+    <title>Clase 81 · 7.7.3 Aseguramiento de la validez de los resultados | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 81</p>
+        <h1>7.7.3 Aseguramiento de la validez de los resultados</h1>
+        <p class="resumen">Aplica el apartado 7.7.3 de ISO/IEC 17025:2017 para analizar seguimiento y actuar ante desviaciones.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Los datos de seguimiento requieren análisis.</li>
+                    <li>Los criterios predefinidos orientan las acciones.</li>
+                    <li>La respuesta debe impedir informar resultados incorrectos.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para analizar seguimiento y actuar ante desviaciones.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos nuevamente a “ISO diecisiete mil veinticinco en acción”. Hoy seguimos recorriendo el capítulo 7.7, y llegamos a un requisito que es como la cereza del pastel: <strong>no basta con hacer seguimiento, también hay que analizarlo y actuar</strong>.</p>
+                <p>Exacto. Hoy vamos con el <strong>7.7.3</strong>, un requisito breve, pero absolutamente poderoso para garantizar que el laboratorio no solo detecte problemas, sino que los atienda antes de generar caos. Vamos a leerlo textualmente.</p>
+                <p>────────────────────────</p>
+                <p><strong>│ REQUISITO 7.7.3</strong></p>
+                <p>“Los datos de las actividades de seguimiento se deben analizar, utilizar para controlar y, cuando sea aplicable, mejorar las actividades del laboratorio. Si se detecta que los resultados de los análisis de datos de las actividades de seguimiento están fuera de los criterios predefinidos, se deben tomar las acciones apropiadas para evitar que se informen resultados incorrectos.”</p>
+                <p>────────────────────────</p>
+                <p>Este requisito es oro puro para un sistema robusto. Aquí la norma nos dice: <em>no sirve de nada recopilar datos si no los analizas y tomas decisiones con ellos</em>.</p>
+                <p>Totalmente. Comentemos técnicamente. El laboratorio debe:</p>
+                <p>1️⃣ <strong>Analizar los datos de seguimiento</strong> —por ejemplo, gráficos de control, z-scores, verificaciones intermedias, controles internos.</p>
+                <p>2️⃣ <strong>Usarlos para controlar el desempeño</strong> —es decir, saber si el método, el equipo o el analista están operando correctamente.</p>
+                <p>3️⃣ <strong>Mejorar las actividades del laboratorio</strong> —si los datos muestran una tendencia, una variabilidad creciente o una desviación recurrente, la organización debe tomar acciones preventivas o correctivas.</p>
+                <p>Y la parte clave: <em>si algo sale fuera de los criterios predefinidos</em>, el laboratorio no puede continuar como si nada pasara. Debe actuar para evitar reportar resultados incorrectos. Eso incluye detener el método, suspender el equipo, revisar calibraciones, iniciar una NC, notificar a clientes si ya se emitieron reportes afectados, etc.</p>
+                <p>Ejemplo práctico:</p>
+                <p>Un laboratorio de calibración monitorea un patrón de masa mediante una verificación semanal. De pronto, la verificación cae fuera del límite de control establecido. De inmediato, se activan acciones:</p>
+                <p>✔ Se revisa la balanza.</p>
+                <p>✔ Se identifica que un componente interno se ha desajustado.</p>
+                <p>✔ Se detienen las calibraciones dependientes de ese rango de medida.</p>
+                <p>✔ Se revisan los trabajos recientes para evaluar impacto.</p>
+                <p>Eso es aplicar el 7.7.3 con madurez.</p>
+                <p>Otro ejemplo:</p>
+                <p>Un laboratorio de ensayos químicos participa en un ensayo de aptitud y obtiene un z-score de 3.0, es decir, “desempeño inaceptable”. Según este requisito, no puede simplemente archivarlo. Debe abrir investigación, revisar preparación de estándares, evaluar analistas, ajustar métodos, recalibrar instrumentos y demostrar que ha recuperado el control.</p>
+                <p>Consejos de implementación eficaz:</p>
+                <p>✔ Define claramente los <strong>criterios predefinidos</strong>: límites de control, criterios de aceptación de interlaboratorios, valores permitidos de z-score, etc.</p>
+                <p>✔ Asegúrate de que el personal <strong>entienda cómo interpretar los datos</strong>, no solo cómo llenarlos.</p>
+                <p>✔ Mantén registros claros de análisis de tendencias; Excel, Minitab o software LIMS pueden ayudar mucho.</p>
+                <p>✔ Documenta las acciones tomadas: quién, cuándo, cómo y con qué evidencia se cerró la desviación.</p>
+                <p>✔ Revisa periódicamente que los criterios sigan siendo adecuados; a veces son tan laxos o tan estrictos que no generan valor.</p>
+                <p>Algo que siempre digo en mis consultorías: “El seguimiento sin análisis es decoración, no gestión.” Este requisito obliga al laboratorio a <strong>convertir datos en decisiones</strong>, y decisiones en <strong>mejora real</strong>.</p>
+                <p>Y para cerrar con broche de oro, aquí va la reflexión del día:</p>
+                <p><strong>“Los datos hablan… pero solo mejoran el laboratorio cuando alguien los escucha.”</strong></p>
+                <p>¡Gracias por acompañarnos! Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Analizar seguimiento y actuar ante desviaciones</h3>
+                <p>Los datos de control muestran un resultado fuera del criterio.</p>
+                <ol>
+                    <li>Especifica qué resultados retendrías y qué comprobarías antes de liberarlos.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué se hace con los datos?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Analizarlos y usarlos para controlar y mejorar cuando corresponda.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Archivarlos sin interpretación.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Revisar solo los favorables.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué activa una respuesta?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Cambiar el título del registro.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Detectar resultados fuera de criterios predefinidos.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Recibir una factura nueva.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué debe evitar la acción?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Guardar evidencia del seguimiento.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Identificar a las personas responsables.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Informar resultados incorrectos.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué evidencia permite revisar la decisión?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Dato fuera de criterio, evaluación y acción tomada.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Solo un aviso genérico.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Únicamente la fecha de la reunión.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué diferencia análisis y registro?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Son idénticos para cualquier control.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Interpretar tendencias y decidir frente a conservar observaciones.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Registrar siempre corrige la desviación.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="80.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="82.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

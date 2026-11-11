@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.11.6 de ISO/IEC 17025:2017 para comprobar cálculos y transferencias.">
+    <title>Clase 116 · 7.11.6 Control de los datos y la gestión de la información | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 116</p>
+        <h1>7.11.6 Control de los datos y la gestión de la información</h1>
+        <p class="resumen">Aplica el apartado 7.11.6 de ISO/IEC 17025:2017 para comprobar cálculos y transferencias.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Cálculos y transferencias requieren comprobación.</li>
+                    <li>La verificación debe ser apropiada y sistemática.</li>
+                    <li>La comparación con fuentes o casos conocidos detecta discrepancias.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para comprobar cálculos y transferencias.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a un episodio más de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos desenredando el capítulo 7.11, que es uno de los más críticos porque protege lo más valioso del laboratorio: <strong>los datos</strong>. Y ahora llegamos a un requisito breve, pero indispensable para asegurar que los resultados sean correctos desde el cálculo… hasta la transferencia.</p>
+                <p>Así es. Puede parecer un requisito pequeño, pero es uno de los que más errores ocasiona en auditorías y uno de los que más impacta en la validez de los resultados. Así que vamos a leer textualmente el requisito <strong>7.11.6</strong>:</p>
+                <p>▌<strong>7.11.6 Los cálculos y transferencias de datos se deben comprobar de una manera apropiada y sistemática.</strong></p>
+                <hr>
+                <p>¡Bum! Cortito, directo… pero poderoso. Este requisito exige que <strong>todos los cálculos y todas las transferencias de datos</strong> que ocurren dentro del laboratorio se verifiquen. Nada debe asumirse como correcto solo porque “el sistema lo calculó” o “el equipo lo transfirió”.</p>
+                <p>Exacto. La palabra clave aquí es <strong>“comprobar”</strong>, y la segunda palabra clave es <strong>“sistemática”</strong>.</p>
+                <p>No basta con revisar “a veces”, “cuando me acuerdo” o “cuando el auditor viene”.</p>
+                <p>Debe haber una forma <strong>documentada, coherente y repetible</strong> de revisar que los cálculos y las transferencias son correctos.</p>
+                <hr>
+                <p>### ¿Qué incluye “cálculos”?</p>
+                <p>Muchísimo. Entre ellos:</p>
+                <p>- Cálculos manuales (a mano o con calculadora).<br>
+- Cálculos en hojas de Excel (¡sí, esas fórmulas que a veces cambian solas!).<br>
+- Cálculos automatizados en equipos.<br>
+- Cálculos de incertidumbre.<br>
+- Cálculos estadísticos.<br>
+- Cálculos generados por LIMS o software especializado.</p>
+                <p>Y no olvidemos algo esencial:</p>
+                <p>Si un laboratorio modifica un archivo Excel o usa macros, esas fórmulas deben revisarse y validarse periódicamente. He visto casos de auditorías en los que una fórmula tenía un error de paréntesis y afectó <strong>años de resultados</strong>. Es por eso que la norma exige un sistema de verificación.</p>
+                <hr>
+                <p>### ¿Qué incluye “transferencia de datos”?</p>
+                <p>Todo movimiento de datos, por ejemplo:</p>
+                <p>- Transferencia automática del equipo al software.<br>
+- Pasar resultados de un cuaderno al sistema.<br>
+- Copiar datos de Excel a un informe.<br>
+- Transferencias vía LIMS entre módulos.<br>
+- Importación o exportación de archivos CSV.<br>
+- Transcripción manual (que es la menos deseable, pero aún existe).</p>
+                <p>Ejemplo real:</p>
+                <p>Un equipo de pH genera datos y los envía al LIMS. Pero si la interfaz está mal configurada, el LIMS puede recibir los valores invertidos o redondeados incorrectamente.</p>
+                <p>Por eso este requisito insiste: ¡verifica siempre las transferencias!</p>
+                <hr>
+                <p>### ¿Cómo cumplir este requisito?</p>
+                <p>Aquí van estrategias claras y efectivas:</p>
+                <p>✔ <strong>Doble verificación</strong> para cálculos manuales.</p>
+                <p>✔ <strong>Validación inicial y periódica</strong> de hojas de cálculo.</p>
+                <p>✔ <strong>Revisión automática con logs</strong> en LIMS.</p>
+                <p>✔ <strong>Pruebas de transferencia</strong> cada vez que se instala o actualiza software.</p>
+                <p>✔ <strong>Comparación aleatoria</strong> entre datos originales y datos reportados.</p>
+                <p>✔ <strong>Procedimiento documentado</strong> que indique quién, cómo y cuándo se revisa.</p>
+                <p>Y un consejo práctico:</p>
+                <p>Utilicen muestras de prueba o sets de datos conocidos para verificar que el sistema está calculando y transfiriendo correctamente. Esto es ideal después de una actualización del software, una reinstalación del sistema o un cambio de configuración.</p>
+                <hr>
+                <p>### Errores comunes que la auditoría detecta</p>
+                <p>Muy comunes, y peligrosos:</p>
+                <p>- Hojas Excel con fórmulas sin protección o sin validación.<br>
+- Copia/pega manual con errores.<br>
+- Resultados que se transcriben sin revisión.<br>
+- LIMS que no ha sido validado en la parte de cálculos.<br>
+- Equipos que transfieren datos sin confirmación de integridad.</p>
+                <p>Y la no conformidad típica es:</p>
+                <p><strong>“El laboratorio no demostró evidencia de verificación sistemática de cálculos y transferencias de datos.”</strong></p>
+                <hr>
+                <p>Para cerrar este episodio, dejamos una frase inspiradora muy acorde a este requisito:</p>
+                <p><strong>“La precisión de un resultado no solo depende de cómo se mide, sino también de cómo se calcula y cómo se transfiere.”</strong></p>
+                <p>¡Gracias por acompañarnos! Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”, donde seguimos desbloqueando los secretos del capítulo 7.11.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Comprobar cálculos y transferencias</h3>
+                <p>Una hoja transforma unidades y transfiere los valores al informe.</p>
+                <ol>
+                    <li>Diseña una prueba de conversión y una comparación del valor transferido con su fuente.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Qué actividades se comprueban?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo cálculos manuales.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Solo transferencias por correo.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Cálculos y transferencias de datos.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Cómo se comprueban?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> De forma apropiada y sistemática.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Solo cuando un cliente reclama.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> De forma improvisada sin criterios.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué error puede detectar una comprobación?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Solo un error en el precio del servicio.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Una fórmula incorrecta o un dato alterado durante la transferencia.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Únicamente el color del formato.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué evidencia respalda la comprobación?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Solo una captura del informe final.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> El nombre del programa.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Comparación con datos conocidos o con la fuente según el caso.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué procede si se detecta una diferencia?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Evaluar su efecto y corregirla antes de confiar en el resultado.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Aceptar siempre el valor transferido.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Cambiar solo la presentación.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="115.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="117.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.8.6.1 de ISO/IEC 17025:2017 para documentar el riesgo en la regla de decisión.">
+    <title>Clase 93 · 7.8.6.1 Información sobre declaraciones de conformidad | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 93</p>
+        <h1>7.8.6.1 Información sobre declaraciones de conformidad</h1>
+        <p class="resumen">Aplica el apartado 7.8.6.1 de ISO/IEC 17025:2017 para documentar el riesgo en la regla de decisión.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>La regla aplicada se documenta.</li>
+                    <li>Se considera el riesgo de aceptación o rechazo incorrecto.</li>
+                    <li>Una regla prescrita se aplica en sus propios términos.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para documentar el riesgo en la regla de decisión.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos una vez más a “ISO diecisiete mil veinticinco en acción”, el podcast donde tomamos requisitos complejos y los convertimos en conocimiento práctico, técnico y con un toque alegre. Hoy nos adentramos en uno de los temas más delicados, más auditados y más polémicos de toda la norma: <strong>las declaraciones de conformidad</strong>, específicamente el requisito <strong>7.8.6.1</strong>.</p>
+                <p>Así es. Aquí no estamos hablando solo de si algo “cumple” o “no cumple”. Estamos hablando de <strong>reglas de decisión</strong>, riesgo estadístico y responsabilidades muy serias para el laboratorio. Vamos entonces a leer <strong>textualmente</strong> el requisito, con su barra lateral:</p>
+                <p>│ <strong>7.8.6 Información sobre declaraciones de conformidad</strong></p>
+                <p><strong>7.8.6.1 Cuando se proporciona una declaración de conformidad con una especificación o norma, el laboratorio debe documentar la regla de decisión aplicada, teniendo en cuenta el nivel de riesgo (tales como una aceptación o rechazo incorrectos y los supuestos estadísticos) asociado con la regla de decisión empleada y aplicar dicha regla.</strong></p>
+                <p><strong>NOTA: Cuando el cliente es quien prescribe la regla de decisión, o se prescribe en reglamentos o documentos normativos, no es necesario considerar adicionalmente el nivel de riesgo.</strong> │</p>
+                <p>¡Ahí está! Este requisito es el corazón de la llamada “metrología de decisión”. La ISO 17025 pide dos cosas clave:</p>
+                <p>1. <strong>Documentar la regla de decisión aplicada</strong>.<br>
+2. <strong>Considerar el nivel de riesgo asociado</strong>, es decir, la probabilidad de aceptar algo que no cumple o rechazar algo que sí cumple.</p>
+                <p>Vamos por partes. Primero, ¿qué es una regla de decisión? Es el conjunto de criterios que definen cómo el laboratorio interpreta un resultado respecto de un límite de especificación. Por ejemplo:</p>
+                <p>- ¿El laboratorio considera la incertidumbre para declarar conformidad?<br>
+- ¿Usa zona gris o guard bands?<br>
+- ¿Requiere que el resultado más la incertidumbre esté completamente dentro del límite?</p>
+                <p>Ejemplo sencillo: un cliente pide analizar plomo en agua con un límite máximo de 10 µg/L. El laboratorio obtiene 9.8 µg/L con una incertidumbre de ±1.5 µg/L.</p>
+                <p>Sin regla de decisión clara, ¿cumple? ¿No cumple? ¿Cumple parcialmente?</p>
+                <p>¡Aquí aparece el riesgo! Podrías estar aceptando un resultado que en realidad rebasa el límite si consideras la incertidumbre.</p>
+                <p>Y por eso la norma exige que documentes tu regla de decisión, y que el cliente sepa qué criterio usaste. Esto evita que el cliente interprete algo distinto a lo que el laboratorio quiso decir. Transparencia total.</p>
+                <p>Ahora, sobre el riesgo. La norma menciona específicamente <strong>aceptación o rechazo incorrectos</strong>, que son:</p>
+                <p>- <strong>Riesgo del consumidor (o del cliente):</strong> aceptar un ítem que no cumple.<br>
+- <strong>Riesgo del productor (o del proveedor de la muestra):</strong> rechazar un ítem que sí cumple.</p>
+                <p>Y aquí un consejo como consultor: <strong>la manera más sólida de gestionar reglas de decisión es adoptar enfoques basados en guard bands</strong>, ampliamente discutidos en la literatura de ILAC, EURACHEM y JCGM. Estos métodos reducen la probabilidad de tomar decisiones equivocadas, sobre todo cuando la incertidumbre es grande en comparación con el límite.</p>
+                <p>Ojo a la nota: si el cliente prescribe la regla de decisión, o si viene impuesta por una normativa (como límites regulatorios ambientales, alimentarios o de seguridad), <strong>entonces el laboratorio no necesita analizar el nivel de riesgo adicional</strong>. Solo aplica la regla establecida.</p>
+                <p>Ejemplo práctico:</p>
+                <p>Una norma indica explícitamente que el resultado sin considerar incertidumbre debe ser ≤ 50 mg/kg. Ahí no inventas reglas. Solo reportas lo que la norma exige.</p>
+                <p>Otro ejemplo: un cliente del sector farmacéutico indica que desea aplicar la regla “simple acceptance”, es decir, el resultado debe estar dentro del límite sin considerar incertidumbre. El laboratorio solo registra esa instrucción y la sigue.</p>
+                <p>Consejo de implementación:</p>
+                <p>✔ Incluye tu regla de decisión estándar en el contrato o revisión de solicitud.</p>
+                <p>✔ Capacita al personal para que entienda cuándo aplicar límites, incertidumbre y zonas grises.</p>
+                <p>✔ Asegura que los informes incluyan una frase clara como:</p>
+                <p>“Se aplicó la regla de decisión XYZ, considerando la incertidumbre expandida (k=2), de acuerdo con el acuerdo establecido con el cliente.”</p>
+                <p>✔ Nunca apliques una regla diferente sin comunicarla.</p>
+                <p>Y una advertencia común: nunca digas “cumple” si la incertidumbre muestra que el resultado podría estar fuera del límite, a menos que tu regla de decisión lo permita explícitamente. ¡Eso es un riesgo enorme para el laboratorio!</p>
+                <p>Y cerramos este episodio con una frase digna del mundo de la metrología de decisión:</p>
+                <p><strong>“Decidir no es solo comparar un número: es comprender el riesgo que hay detrás.”</strong></p>
+                <p>Gracias por escucharnos en “ISO diecisiete mil veinticinco en acción”. ¡Nos vemos en el siguiente episodio!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Documentar el riesgo en la regla de decisión</h3>
+                <p>Un resultado está cerca del límite y se pide declarar conformidad.</p>
+                <ol>
+                    <li>Explica qué regla aplicarías cerca del límite y qué dejarías registrado.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué se documenta?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> La regla de decisión aplicada.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Solo el valor medido.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> El costo de repetir el ensayo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué riesgo se considera?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Solo el riesgo de demora comercial.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Aceptación o rechazo incorrecto y supuestos pertinentes.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> El número de criterios del informe.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué ocurre si la regla ya está prescrita?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Se reemplaza siempre por la más estricta.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Se omite toda referencia.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Se aplica la regla prescrita sin una consideración adicional del riesgo propia.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué problema crea improvisarla al ver el resultado?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> La decisión deja de ser consistente con criterios predefinidos.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Mejora automáticamente su objetividad.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> El resultado cambia de unidad.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué evidencia permite reproducir la declaración?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Solo la palabra «cumple».</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Regla, criterio y resultado vinculados.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> La firma del transportista.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="92.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="94.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

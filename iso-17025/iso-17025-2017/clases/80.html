@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.7.2 de ISO/IEC 17025:2017 para comparar desempeño con otros laboratorios.">
+    <title>Clase 80 · 7.7.2 Aseguramiento de la validez de los resultados | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 80</p>
+        <h1>7.7.2 Aseguramiento de la validez de los resultados</h1>
+        <p class="resumen">Aplica el apartado 7.7.2 de ISO/IEC 17025:2017 para comparar desempeño con otros laboratorios.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Las comparaciones externas complementan el seguimiento interno.</li>
+                    <li>Se eligen cuando son apropiadas y disponibles.</li>
+                    <li>La participación se planifica y revisa.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para comparar desempeño con otros laboratorios.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a un nuevo episodio de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos explorando el fascinante mundo del aseguramiento de la validez de los resultados, y nos toca un requisito que pone a los laboratorios a mirarse en el espejo… pero no solos, sino comparándose con otros: <strong>el 7.7.2</strong>.</p>
+                <p>¡Así es! Porque no basta con que un laboratorio diga “yo soy bueno”, tiene que demostrarlo contrastándose con los demás. Y eso lo logramos con ensayos de aptitud y comparaciones interlaboratorio. Vamos a leer textualmente el requisito, con su nota incluida.</p>
+                <p>────────────────────────</p>
+                <p><strong>│ REQUISITO 7.7.2</strong></p>
+                <p>“El laboratorio debe hacer seguimiento de su desempeño mediante comparación con los resultados de otros laboratorios, cuando estén disponibles y sean apropiados. Este seguimiento se debe planificar y revisar y debe incluir, pero no limitarse a, una o ambas de las siguientes:</p>
+                <p>a) participación en ensayos de aptitud;</p>
+                <p>NOTA La Norma ISO/IEC 17043 contiene información adicional sobre los ensayos de aptitud y los proveedores de ensayos de aptitud. Se consideran competentes los proveedores de ensayos de aptitud que cumplen los requisitos de la Norma ISO/IEC 17043.</p>
+                <p>b) participación en comparaciones interlaboratorio diferentes de ensayos de aptitud.”</p>
+                <p>────────────────────────</p>
+                <p>Este requisito es muy claro: el laboratorio debe compararse con pares para confirmar que sus resultados están dentro de un desempeño aceptable. Es casi como cuando uno juega futbolito con amigos… tú crees que eres buenísimo hasta que te enfrentas con otros equipos y descubres tu verdadero nivel.</p>
+                <p>Exacto. Comentemos técnicamente. Los <strong>ensayos de aptitud</strong> (inciso a) son el mecanismo más formal y reconocido. Son organizados por un proveedor competente —y aquí la nota es importantísima— porque <strong>solo se consideran confiables los ensayos de aptitud ofrecidos por proveedores que cumplen ISO/IEC 17043</strong>.</p>
+                <p>Esto garantiza que el material enviado, el diseño estadístico y la evaluación del desempeño estén técnicamente controlados. El laboratorio recibe una muestra, la analiza como cualquier otra y luego compara su resultado con un valor asignado. Recibe un z-score, un En, o el estadístico que aplique.</p>
+                <p>Y si no existen ensayos de aptitud disponibles, la norma abre la puerta al inciso <strong>b)</strong>: comparaciones interlaboratorio. Estas pueden ser mucho más flexibles. Por ejemplo, tres laboratorios que realizan ensayos de dureza pueden acordar medir el mismo bloque y comparar resultados. No es un ensayo de aptitud formal, pero ayuda a evaluar desempeño relativo.</p>
+                <p>Ejemplo práctico:</p>
+                <p>Un laboratorio de análisis de suelos participa cada seis meses en un ensayo de aptitud para Fósforo, Nitrógeno y Potasio. Obtiene un z-score de –0.2, lo cual es excelente. Pero en el análisis de Hierro resulta con un z-score de 3.1, lo cual indica un desempeño insatisfactorio. ¿Qué hace el laboratorio? Investiga: revisa sus curvas de calibración, verifica la limpieza de la línea ICP, detecta un bloqueo parcial y corrige el problema. ¡Esto es aseguramiento real!</p>
+                <p>Consejo para la implementación:</p>
+                <p>✔ Mantén un plan anual indicando qué comparaciones se harán, cuándo y con qué proveedor.</p>
+                <p>✔ Si no hay proveedor ISO 17043, documenta la justificación y organiza comparaciones interlaboratorio robustas.</p>
+                <p>✔ Analiza profundamente los resultados: no basta recibir el informe y archivarlo. Detecta tendencias, repite si es necesario y registra acciones.</p>
+                <p>✔ Mide la eficacia de las acciones correctivas: si siempre fallas en el mismo analito, algo estructural está pasando.</p>
+                <p>Algo muy importante: el laboratorio no debe considerar estas comparaciones como auditorías externas “que lo juzgan”, sino como oportunidades gratuitas de aprendizaje técnico. De hecho, muchos laboratorios mejoran su método gracias a los informes de los ensayos de aptitud.</p>
+                <p>Y para cerrar este episodio con una buena reflexión, les dejo esta frase:</p>
+                <p><strong>“Compararse no es competir, es crecer.”</strong></p>
+                <p>¡Gracias por escucharnos! Nos vemos en un próximo episodio de “ISO diecisiete mil veinticinco en acción”.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Comparar desempeño con otros laboratorios</h3>
+                <p>El equipo debe planificar una comparación externa.</p>
+                <ol>
+                    <li>Define qué compararías y cómo investigarías un resultado discrepante.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Cuándo se compara con otros laboratorios?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo al cambiar de sede.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Siempre con cualquier participante.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Cuando está disponible y es apropiado.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué opción contempla el requisito?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Ensayos de aptitud u otras comparaciones interlaboratorio.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Comparar únicamente facturas.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Revisar solo tiempos de entrega.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué se hace con la participación?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Se improvisa sin objetivos.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Se planifica y revisa.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Se archiva al inscribirse.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué distingue una comparación externa de un control interno?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Solo compara turnos de una misma área.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Evalúa únicamente el diseño del informe.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Contrasta el desempeño frente a resultados de otros laboratorios.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué puede aportar una discrepancia?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Evidencia para investigar y mejorar el desempeño.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Una autorización automática para cambiar datos.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> La certeza de que fallaron todos los controles.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="79.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="81.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

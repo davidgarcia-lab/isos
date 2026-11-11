@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.8.4.2 de ISO/IEC 17025:2017 para incluir muestreo en certificados cuando corresponde.">
+    <title>Clase 90 · 7.8.4.2 Requisitos específicos para los certificados de calibración | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 90</p>
+        <h1>7.8.4.2 Requisitos específicos para los certificados de calibración</h1>
+        <p class="resumen">Aplica el apartado 7.8.4.2 de ISO/IEC 17025:2017 para incluir muestreo en certificados cuando corresponde.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>El muestreo puede afectar la interpretación de una calibración.</li>
+                    <li>La responsabilidad del laboratorio activa los requisitos pertinentes.</li>
+                    <li>La información de 7.8.5 complementa el certificado.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para incluir muestreo en certificados cuando corresponde.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”, donde seguimos desmenuzando los requisitos que hacen que un laboratorio funcione con precisión y confianza. Hoy nos toca un requisito breve, pero absolutamente clave cuando el laboratorio realiza actividades de muestreo vinculadas a certificados de calibración.</p>
+                <p>Así es. Un requisito que a veces pasa desapercibido porque se habla poco de <em>muestreo en calibración</em>, pero cuando ocurre, debe documentarse con el mismo rigor que en los ensayos. Vamos entonces a leer textualmente el requisito <strong>7.8.4.2</strong>, con su barra lateral correspondiente:</p>
+                <p>│ <strong>7.8.4.2 Cuando el laboratorio es responsable de la actividad de muestreo, los certificados de calibración deben cumplir con los requisitos enumerados en el apartado 7.8.5, cuando sea necesario para la interpretación de los resultados de calibración.</strong> │</p>
+                <p>Aunque breve, este requisito es clarísimo. Nos está diciendo: <em>si el laboratorio toma la muestra, el certificado de calibración debe incluir la información requerida en 7.8.5, siempre que esta sea necesaria para interpretar los resultados</em>. Pero, ¿qué significa “muestreo” en el contexto de calibración?</p>
+                <p>Buena pregunta. En calibración, el “muestreo” puede referirse, por ejemplo, a:</p>
+                <p>- la selección, extracción o preparación de muestras para calibrar instrumentos que usan sustancias (como soluciones patrón),<br>
+- o a la recolección de elementos o dispositivos que requieren ser calibrados bajo ciertas condiciones específicas,<br>
+- o incluso a situaciones en las que el laboratorio debe desplazarse para tomar lecturas <em>in situ</em> (sonómetros, luxómetros, balanzas empotradas, etc.), donde las condiciones de uso se consideran parte del “muestreo operativo”.</p>
+                <p>Y aquí entra el 7.8.5, que exige que se documenten aspectos como:</p>
+                <p>- ubicación del muestreo,<br>
+- fecha y hora,<br>
+- método o plan de muestreo,<br>
+- quem realizó la actividad,<br>
+- condiciones que puedan influir en la calibración,<br>
+- identificación del equipo utilizado para tomar la muestra o realizar la extracción.</p>
+                <p>Pongamos un ejemplo práctico. Imagina un laboratorio que calibra balanzas industriales instaladas en plantas de producción. Para poder realizar la calibración, debe extraer muestras de pesas patrón industriales que se colocan en la balanza. Aunque no es “muestreo” tradicional, es una actividad equivalente que influye en el proceso. Esto debe registrarse claramente en el certificado si afecta la interpretación de la calibración.</p>
+                <p>Otro ejemplo: calibración de equipos de medición de gases en campo. Si el laboratorio toma una muestra ambiental o introduce patrones gaseosos bajo condiciones específicas de temperatura y presión, esa actividad de muestreo debe documentarse para que el cliente comprenda en qué condiciones se obtuvo el resultado.</p>
+                <p>Consejo práctico de implementación: <strong>si el laboratorio realiza cualquier tipo de actividad previa que pueda influir en la calibración, trátalo como “muestreo” según ISO 17025 y activa automáticamente los requisitos del 7.8.5</strong>. Esto evitará no conformidades típicas como “falta de información del lugar de muestreo” o “no se documentaron condiciones que podrían afectar la calibración”.</p>
+                <p>Nota importante: este requisito no dice que <em>siempre</em> deban incluirse los elementos de 7.8.5, sino “cuando sea necesario”. Por eso, es clave que el laboratorio tenga criterios claros para decidir cuándo el muestreo afecta la interpretación del resultado.</p>
+                <p>Y como recomendación final para los laboratorios: <strong>no subestimen el poder del contexto en una calibración</strong>. Documentar adecuadamente la actividad previa asegura que el certificado sea completo, reproducible y técnicamente válido.</p>
+                <p>Y cerramos con la frase reflexiva del día: <strong>“La calibración no empieza en el laboratorio, empieza donde se obtiene la información que la hace confiable.”</strong></p>
+                <p>¡Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Incluir muestreo en certificados cuando corresponde</h3>
+                <p>Una calibración depende de ítems seleccionados por el laboratorio.</p>
+                <ol>
+                    <li>Explica cómo documentarías la selección de ítems y su alcance.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué requisito complementa el certificado?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> La información de muestreo del 7.8.5.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Solo el nombre de la oficina de archivo.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> El precio del muestreo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Cuándo se aplica?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Solo si el cliente entregó todos los ítems.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Cuando el laboratorio es responsable y los datos son necesarios para interpretar.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo cuando el certificado tiene más de una página.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué aporta declarar el plan o método?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Una extensión automática de la validez.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Un sustituto de la incertidumbre.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Contexto sobre cómo se seleccionaron los ítems.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué riesgo hay al omitir la selección pertinente?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Puede interpretarse que los resultados cubren más de lo demostrado.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> La trazabilidad mejora.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Los resultados quedan autorizados.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué puede incluirse cuando sea necesario?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> La lista de precios de otros clientes.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Identificación, fecha, lugar o condiciones pertinentes de muestreo.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> La agenda del auditor.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="89.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="91.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

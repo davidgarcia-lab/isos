@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 4.2.3 de ISO/IEC 17020:2012 para proteger información procedente de terceros.">
+    <title>Clase 09 · 4.2.3 Confidencialidad | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17020">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17020:2012</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 4 <span>·</span> Clase 09</p>
+        <h1>4.2.3 Confidencialidad</h1>
+        <p class="resumen">Aplica el apartado 4.2.3 de ISO/IEC 17020:2012 para proteger información procedente de terceros.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Los datos de terceros conservan su carácter confidencial.</li>
+                    <li>El origen no autoriza la difusión.</li>
+                    <li>El acceso controlado protege la información.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para proteger información procedente de terceros.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17020:2012.</p>
+                </header>
+                <iframe title="Audio del apartado 4.2.3 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/2yeTEYPbCv8CXG4QYy8trD" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos nuevamente a “ISO diecisiete mil veinte en acción”, el podcast donde cada requisito se transforma en claridad, práctica y una buena conversación. Hoy seguimos con el tema de <strong>confidencialidad</strong>, pero ahora entramos en un matiz muy especial: la información que NO viene directamente del cliente.</p>
+                <p>Exacto, y para entrar en materia, como siempre, leemos textualmente el requisito <strong>4.2.3</strong>, que dice:</p>
+                <p><strong>“La información sobre el cliente obtenida de fuentes distintas al cliente (por ejemplo, una persona que realiza una queja, de autoridades reglamentarias) debe tratarse como información confidencial.”</strong></p>
+                <p>¡Ahí lo tienen! Cortito, pero con un mensaje súper potente. Este requisito nos dice que, si el organismo recibe información <em>sobre</em> un cliente, pero esa información viene de un tercero —una autoridad, un denunciante, un usuario, un proveedor, un trabajador o cualquier otra fuente—, esa información debe ser tratada como <strong>confidencial</strong>, igual que si el cliente la hubiera entregado.</p>
+                <p>Esto es importantísimo porque muchas veces los organismos reciben quejas o denuncias con datos muy sensibles. Por ejemplo:</p>
+                <p>– Un trabajador de la empresa denuncia condiciones inseguras.</p>
+                <p>– Un cliente final reporta fallas graves en un producto inspeccionado.</p>
+                <p>– Una autoridad reglamentaria entrega datos de incidentes o incumplimientos.</p>
+                <p>Y aquí la norma dice: toda esa información, aunque no provenga del cliente, debe protegerse. El organismo no puede divulgarla, compartirla libremente ni usarla de forma indebida. Tampoco puede usarla como chisme corporativo ni comentarla en pasillos.</p>
+                <p>Exacto. Esto protege tanto al denunciante como al cliente. A veces, la información que llega por terceros es extremadamente sensible: auditorías regulatorias, investigaciones internas, comunicaciones de seguridad, alertas técnicas, etc. La confidencialidad evita que haya represalias, malentendidos o daños a la reputación.</p>
+                <p>Ejemplo práctico: Un cliente final envía una queja indicando que un equipo inspeccionado presenta vibraciones peligrosas. El organismo recibe esta información para evaluar si corresponde una acción. Pero esa queja NO puede divulgarse al público ni usarse para otros fines que no correspondan al proceso. Incluso, debe manejarse con discreción hasta con el personal interno.</p>
+                <p>Otro ejemplo: Una autoridad reglamentaria comunica al organismo que una empresa tiene un historial reciente de accidentes y solicita inspecciones extraordinarias. Esa información también debe gestionarse como confidencial. No puede compartirse con otros clientes ni con terceros no autorizados.</p>
+                <p>¿Cómo implementamos este requisito de forma eficaz?</p>
+                <p>Primero, el procedimiento de <strong>gestión de quejas</strong> debe incluir cláusulas claras de confidencialidad sobre la información proporcionada por terceros.</p>
+                <p>Segundo, cuando la información provenga de autoridades, debe almacenarse en un archivo seguro y con acceso restringido.</p>
+                <p>Tercero, el personal debe recibir capacitación para entender que toda información sobre un cliente, venga de donde venga, es confidencial.</p>
+                <p>Y un tip clave para organismos pequeños: establezcan un registro específico para manejo de “información de terceros”. Eso permite demostrarle al ente acreditador que la confidencialidad está siendo aplicada de forma sistemática.</p>
+                <p>Y algo más: esta información no debe influir de manera indebida en la imparcialidad. El hecho de recibir comentarios de terceros no significa que el organismo deba actuar de forma parcial o anticipada. La información debe verificarse y tratarse dentro del marco técnico y contractual.</p>
+                <p>En otras palabras, confidencialidad y imparcialidad van de la mano aquí. Proteger la información no significa darle un sesgo; significa manejarla responsablemente.</p>
+                <p>Y ahora, nuestra frase reflexiva del episodio de hoy:</p>
+                <p><strong>“La verdadera ética no se demuestra con lo que se dice públicamente, sino con lo que se protege en silencio.”</strong></p>
+                <p>¡Gracias por acompañarnos en otro episodio de “ISO diecisiete mil veinte en acción”! Nos escuchamos en el próximo capítulo.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Proteger información procedente de terceros</h3>
+                <p>Una persona presenta una queja con información sobre un cliente.</p>
+                <ol>
+                    <li>Define quién puede consultar los datos y cómo documentarías cualquier comunicación.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Cómo se trata esa información?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Como confidencial.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Como pública por proceder de un tercero.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Como ajena al organismo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué fuentes pueden aportar estos datos?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Solo el propio cliente.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Personas que presentan quejas o autoridades, entre otras.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo los empleados del organismo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué error debe evitarse?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Limitar el acceso a personal autorizado.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Registrar la información en el expediente pertinente.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Reenviar los datos indiscriminadamente por suponer que el origen elimina la reserva.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué medida facilita la protección?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Restringir acceso y controlar cualquier comunicación.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Guardar el aviso en una carpeta pública.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Copiarlo en todos los informes.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué criterio conserva la protección?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> La persona usó un formato determinado.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> La información trata sobre el cliente y proviene de una fuente distinta.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> El dato se recibió durante la mañana.</label>
+                    </fieldset>
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17020-2012.html#capitulo-4"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="8.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="10.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

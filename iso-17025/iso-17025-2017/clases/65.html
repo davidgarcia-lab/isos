@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.2.2.3 de ISO/IEC 17025:2017 para vincular desempeño con necesidades del cliente.">
+    <title>Clase 65 · 7.2.2.3 Validación de los métodos | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 65</p>
+        <h1>7.2.2.3 Validación de los métodos</h1>
+        <p class="resumen">Aplica el apartado 7.2.2.3 de ISO/IEC 17025:2017 para vincular desempeño con necesidades del cliente.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>El desempeño se evalúa para un uso concreto.</li>
+                    <li>Las características elegidas deben ser pertinentes.</li>
+                    <li>Los requisitos del cliente orientan los criterios.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para vincular desempeño con necesidades del cliente.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                <iframe title="Audio del apartado 7.2.2.3 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/6ZJJSlJtKXkXuMNmToTb9T" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos avanzando en el mundo de la validación de métodos, y nos toca un requisito que, aunque parece “suavecito”, en realidad es uno de los más exigentes en términos de demostrar la competencia técnica del laboratorio: <strong>el 7.2.2.3</strong>.</p>
+                <p>Exactamente. Este requisito es la conexión entre la validación que hace el laboratorio y lo que realmente necesita el cliente. Así que, como siempre, vamos a leerlo <strong>textualmente</strong>, junto con su nota. Atención:</p>
+                <p>│ <strong>7.2.2.3 Las características de desempeño de los métodos validados tal como fueron evaluadas para su uso previsto, deben ser pertinentes para las necesidades del cliente y deben ser coherentes con los requisitos especificados.</strong> │</p>
+                <p>│ <strong>NOTA:</strong> Las características de desempeño pueden incluir, pero no se limitan a, el rango de medición, la exactitud, la incertidumbre de medición de los resultados, el límite de detección, el límite de cuantificación, la selectividad del método, la linealidad, la repetibilidad o la reproducibilidad, la robustez ante influencias externas o la sensibilidad cruzada frente a las interferencias provenientes de la matriz de la muestra o del objeto de ensayo y el sesgo. │</p>
+                <p>¡Qué maravilla de requisito! Aquí la norma nos dice: <em>No basta con validar un método… hay que asegurarse de que lo validado realmente sirve para lo que el cliente necesita.</em> Es decir, las características de desempeño deben <strong>tener sentido</strong>, ser <strong>relevantes</strong> y ser <strong>coherentes</strong> con los requisitos.</p>
+                <p>Técnicamente, esto implica que cada parámetro evaluado durante la validación debe estar alineado con:</p>
+                <p>1. <strong>El uso previsto del método.</strong><br>
+2. <strong>Las necesidades del cliente.</strong><br>
+3. <strong>Los requisitos especificados en normativa, contratos o estándares.</strong></p>
+                <p>Por ejemplo, si un cliente necesita detectar un contaminante a niveles de partes por billón, pero el laboratorio solo validó el método para rangos en partes por millón, entonces <strong>la validación no es pertinente</strong> para ese cliente.</p>
+                <p>O si el método requiere distinguir compuestos muy similares, pero la selectividad no fue evaluada adecuadamente… entonces el desempeño no es coherente con el uso previsto.</p>
+                <p>Vamos a comentar técnicamente la nota porque es una joya: lista las características de desempeño que pueden —y normalmente deben— evaluarse:</p>
+                <p>- <strong>Rango de medición:</strong> el intervalo donde el método opera con confiabilidad.<br>
+- <strong>Exactitud:</strong> qué tan cerca está el resultado del valor verdadero.<br>
+- <strong>Incertidumbre:</strong> la estimación cuantitativa de la calidad del resultado.<br>
+- <strong>Límite de detección (LOD) y de cuantificación (LOQ):</strong> esencial en ensayos traza.<br>
+- <strong>Selectividad:</strong> capacidad del método para medir lo que debe medir, sin interferencias.<br>
+- <strong>Linealidad:</strong> relación proporcional entre concentración y respuesta.<br>
+- <strong>Repetibilidad y reproducibilidad:</strong> estabilidad del método bajo diferentes condiciones.<br>
+- <strong>Robustez:</strong> resistencia del método a pequeñas variaciones.<br>
+- <strong>Sensibilidad cruzada:</strong> cómo afecta la matriz o interferencias externas.<br>
+- <strong>Sesgo:</strong> desviación sistemática del resultado.</p>
+                <p>Ejemplo práctico:</p>
+                <p>Un laboratorio desarrolla un método para medir plomo en cosméticos. El cliente necesita reportar niveles tan bajos como 0.1 ppm.</p>
+                <p>→ La validación debe incluir límites de detección adecuados, linealidad en bajas concentraciones, exactitud certificada y estimación de incertidumbre.</p>
+                <p>Si el método solo demuestra buen desempeño a partir de 1 ppm, entonces <strong>no es pertinente</strong> para las necesidades del cliente.</p>
+                <p>Otro ejemplo:</p>
+                <p>Un cliente solicita identificar microorganismos específicos en alimentos. El método debe validar selectividad, sensibilidad cruzada y robustez. La reproducibilidad debe ser acorde con normas microbiológicas.</p>
+                <p>Si el método no demuestra capacidad de discriminar microorganismos similares, no cumple el requisito.</p>
+                <p>Consejos de implementación:</p>
+                <p>- Antes de validar, <strong>determina claramente el uso previsto y los requisitos del cliente</strong>.<br>
+- Diseña la validación enfocándose en las características críticas del método.<br>
+- Documenta por qué cada característica evaluada es pertinente.<br>
+- Asegúrate de que los criterios de aceptación provengan de fuentes confiables (normas, literatura científica, experiencia técnica).<br>
+- Revisa con el cliente si hay límites, cuantificaciones o condiciones especiales que deban incluirse.<br>
+- Si el cliente tiene requisitos específicos, asegúrate de que la validación los cubra.</p>
+                <p>Importante: este requisito ayuda a evitar validaciones “genéricas” que no sirven en la práctica. Una validación robusta es específica, relevante y totalmente alineada con el propósito técnico del método.</p>
+                <p>Y para cerrar, aquí va la frase motivadora:</p>
+                <p><strong>“Un método validado solo es valioso cuando su desempeño responde realmente a las necesidades del cliente.”</strong></p>
+                <p>¡Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Vincular desempeño con necesidades del cliente</h3>
+                <p>Un método validado debe responder a una solicitud con criterios de exactitud distintos.</p>
+                <ol>
+                    <li>Elige dos características y explica cómo decidirías si el método satisface la solicitud.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Qué deben cumplir las características de desempeño?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Ser idénticas para todos los métodos.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Limitarse a las más fáciles de medir.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Ser pertinentes al uso y coherentes con requisitos especificados.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué ejemplo puede ser pertinente?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Precisión, selectividad o intervalo de medición.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Número de páginas del informe.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Antigüedad del contrato.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué se compara para decidir aptitud?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Costo del equipo y tamaño del archivo.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Desempeño evaluado y necesidad del cliente.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Fechas de firma de la oferta.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué ocurre si la precisión no satisface el uso?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> La validación previa garantiza aptitud universal.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Se corrige solo cambiando el título.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> El método no demuestra aptitud para ese uso.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué criterio evita pruebas innecesarias?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Elegir características relevantes para el uso previsto.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Medir todo sin relacionarlo con requisitos.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Omitir cualquier criterio por experiencia previa.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="64.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="66.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.11.3 de ISO/IEC 17025:2017 para proteger la información y gestionar fallas.">
+    <title>Clase 113 · 7.11.3 Control de los datos y la gestión de la información | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 113</p>
+        <h1>7.11.3 Control de los datos y la gestión de la información</h1>
+        <p class="resumen">Aplica el apartado 7.11.3 de ISO/IEC 17025:2017 para proteger la información y gestionar fallas.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>El sistema protege acceso, integridad y conservación de datos.</li>
+                    <li>El entorno de operación debe ser adecuado.</li>
+                    <li>Las fallas y las acciones se documentan.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para proteger la información y gestionar fallas.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos avanzando en este apasionante capítulo sobre <strong>control de datos y gestión de la información</strong>, y llegamos a uno de los requisitos más completos y exigentes: el <strong>7.11.3</strong>, que nos dice exactamente cómo debe estar protegido, mantenido y gestionado el sistema de información del laboratorio.</p>
+                <p>Así es. Este requisito es como una lista de verificación para asegurarnos de que la información —ese activo tan valioso— esté segura, íntegra y disponible. Y como siempre, comenzamos leyendo <strong>textualmente</strong> el requisito:</p>
+                <p>▌<strong>7.11.3 El sistema de gestión de la información del laboratorio debe:</strong></p>
+                <p><strong>a) estar protegido contra acceso no autorizado;</strong></p>
+                <p><strong>b) estar salvaguardado contra manipulación indebida y pérdida;</strong></p>
+                <p><strong>c) ser operado en un ambiente que cumpla con las especificaciones del proveedor o del laboratorio o, en caso de sistemas no informáticos, que proporcione condiciones que salvaguarden la exactitud del registro y transcripción manuales;</strong></p>
+                <p><strong>d) ser mantenido de manera que se asegure la integridad de los datos y de la información;</strong></p>
+                <p><strong>e) incluir el registro de los fallos del sistema y el registro de las acciones inmediatas y correctivas apropiadas.</strong></p>
+                <hr>
+                <p>¡Qué belleza de requisito! Cortito, directo y totalmente esencial. Vamos a desmontarlo parte por parte para entender lo que la norma realmente exige.</p>
+                <hr>
+                <p>### 🔹 <strong>a) Protección contra acceso no autorizado</strong></p>
+                <p>Esto implica que solo personas autorizadas puedan acceder al sistema. Y eso abarca:</p>
+                <p>- Control de contraseñas,<br>
+- Perfiles de usuario,<br>
+- Bloqueo de sesiones,<br>
+- Control de accesos físicos a salas de servidores,<br>
+- Restricciones en bases de datos y LIMS.</p>
+                <p>Ejemplo práctico:</p>
+                <p>Un analista no debe tener acceso para modificar resultados aprobados. Un técnico externo no debe entrar al sistema sin autorización. ¡Eso es acceso no autorizado!</p>
+                <hr>
+                <p>### 🔹 <strong>b) Protección contra manipulación indebida y pérdida</strong></p>
+                <p>Esto es crítico. El sistema debe evitar alteraciones no controladas y pérdida de datos. La norma nos dice: protege tus datos como si fueran oro… porque lo son.</p>
+                <p>Incluye:</p>
+                <p>- Copias de seguridad,<br>
+- Controles de edición,<br>
+- Sistemas de auditoría (logs),<br>
+- Restricciones para evitar borrar registros,<br>
+- Almacenamiento seguro.</p>
+                <p>Ejemplo:</p>
+                <p>Si un informe puede ser modificado sin dejar rastro, hay un incumplimiento. El sistema siempre debe dejar evidencia de quién, cuándo y qué cambió.</p>
+                <hr>
+                <p>### 🔹 <strong>c) Operación en ambiente adecuado</strong></p>
+                <p>Aquí la norma se pone muy técnica. El sistema debe funcionar bajo las <strong>condiciones recomendadas por el proveedor</strong> o definidas por el laboratorio.</p>
+                <p>Para sistemas informáticos:</p>
+                <p>- Requisitos de hardware,<br>
+- Sistema operativo compatible,<br>
+- Versiones del software,<br>
+- Actualizaciones controladas.</p>
+                <p>Para sistemas no informáticos:</p>
+                <p>- Buena iluminación,<br>
+- Formularios legibles,<br>
+- Evitar contaminación en registros manuscritos,<br>
+- Control de condiciones que afecten la precisión de escritura o lectura.</p>
+                <p>Ejemplo:</p>
+                <p>Si un software diseñado para Windows 10 se usa en Windows 7 y falla… ¡eso es incumplimiento del 7.11.3 c)!</p>
+                <hr>
+                <p>### 🔹 <strong>d) Mantenimiento para asegurar integridad</strong></p>
+                <p>La integridad de datos es el corazón de este literal. Implica:</p>
+                <p>- Mantenimiento preventivo de software y hardware,<br>
+- Verificación periódica de respaldos,<br>
+- Actualizaciones controladas,<br>
+- Monitoreo de funcionamiento,<br>
+- Validación después de cambios.</p>
+                <p>Un sistema sin mantenimiento no solo falla… ¡pone en riesgo toda la acreditación!</p>
+                <hr>
+                <p>### 🔹 <strong>e) Registro de fallos y acciones</strong></p>
+                <p>Este punto es hermoso porque obliga a tener trazabilidad. Si el sistema falla, no basta con reiniciarlo. Debe registrarse:</p>
+                <p>- Qué falló,<br>
+- Cuándo falló,<br>
+- Qué impacto tuvo,<br>
+- Qué acción inmediata se tomó,<br>
+- Qué acción correctiva se implementó.</p>
+                <p>Ejemplo práctico:</p>
+                <p>El LIMS se cayó durante dos horas. Debe registrarse:</p>
+                <p>- Interrupción,<br>
+- Afectación en tiempos,<br>
+- Ensayos pendientes,<br>
+- Medidas adoptadas,<br>
+- Corrección o prevención futura.</p>
+                <hr>
+                <p>Para una implementación eficaz recomiendo:</p>
+                <p>- Usar un LIMS o sistema bien administrado y con control de accesos.<br>
+- Crear procedimientos de respaldo y recuperación.<br>
+- Mantener bitácoras de fallos y acciones correctivas.<br>
+- Capacitar al personal en integridad de datos (ALCOA+, por ejemplo).<br>
+- Revisar periódicamente logs y controles de seguridad.</p>
+                <hr>
+                <p>Y cerramos este episodio con una reflexión poderosa:</p>
+                <p><strong>“La confiabilidad de un resultado depende tanto del analista como del sistema que lo resguarda.”</strong></p>
+                <p>¡Gracias por acompañarnos! Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Proteger la información y gestionar fallas</h3>
+                <p>Un sistema registra una interrupción que pudo afectar archivos.</p>
+                <ol>
+                    <li>Describe cómo comprobarías los archivos afectados por la interrupción.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Qué debe protegerse?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo el aspecto del informe.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Únicamente el equipo físico.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Acceso autorizado e integridad de datos frente a manipulación o pérdida.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué condición debe respetarse en la operación?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Un entorno conforme a requisitos aplicables del sistema.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Cualquier condición mientras encienda.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo el horario de oficina.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué se registra cuando hay fallas?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Solo la hora de almuerzo.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> La falla y las acciones inmediatas y correctivas pertinentes.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Una copia del manual.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué ayuda a proteger la integridad?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Permitir cambios anónimos sin rastreo.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Guardar solo el último resultado sin respaldo.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Controles y registros que permitan verificar preservación y acceso.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué procede si la interrupción afecta datos?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Evaluar su integridad y documentar las acciones.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Asumir que no hubo efecto.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Reemplazar el informe sin revisar.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="112.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="114.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

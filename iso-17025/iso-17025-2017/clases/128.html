@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 8.4.2 de ISO/IEC 17025:2017 para controlar el ciclo de vida de registros.">
+    <title>Clase 128 · 8.4.2 – Control de registros (Opción A) | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 8 <span>·</span> Clase 128</p>
+        <h1>8.4.2 – Control de registros (Opción A)</h1>
+        <p class="resumen">Aplica el apartado 8.4.2 de ISO/IEC 17025:2017 para controlar el ciclo de vida de registros.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Los controles cubren desde identificación hasta disposición.</li>
+                    <li>Los plazos consideran obligaciones contractuales.</li>
+                    <li>La disponibilidad se equilibra con la confidencialidad.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para controlar el ciclo de vida de registros.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                <p>¡Hola, hola, comunidad maravillosa de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”, donde seguimos desarmando la norma para convertirla en herramientas prácticas y aplicables en el laboratorio. Hoy continuamos con el apartado <strong>8.4 Control de registros</strong>, y nos toca un requisito robusto, completo y crítico: el <strong>8.4.2</strong>.</p>
+                <p>Así es. Este requisito nos dice, básicamente: “No solo generes registros… ¡contrólalos como si fueran tesoros!” Y como siempre, empezamos leyendo el requisito <strong>textualmente</strong>, incluyendo la nota.</p>
+                <p>\| <strong>Requisito 8.4.2</strong></p>
+                <p><strong>“El laboratorio debe implementar los controles necesarios para la identificación, almacenamiento, protección, copia de seguridad, archivo, recuperación, tiempo de conservación y disposición de sus registros. El laboratorio debe conservar registros durante un período coherente con sus obligaciones contractuales. El acceso a estos registros debe ser coherente con los acuerdos de confidencialidad y los registros deben estar disponibles fácilmente.”</strong></p>
+                <p><strong>NOTA:</strong> <em>El apartado 7.5 contiene requisitos adicionales con respecto a los registros técnicos.</em> \|</p>
+                <p>¡Qué belleza de requisito! Amplio, preciso y lleno de obligaciones claras. Este es uno de los puntos donde más se evidencia la madurez de un sistema de gestión: cómo maneja los registros.</p>
+                <p>Vamos desmenuzándolo por partes, porque aquí hay mucho oro técnico.</p>
+                <hr>
+                <p>### 🔹 Identificación</p>
+                <p>Los registros deben estar claramente identificados: nombre, fecha, responsable, proceso al que pertenecen… Esto garantiza trazabilidad.</p>
+                <p><strong>Ejemplo:</strong> Hoja de trabajo con código del ensayo, fecha, analista, equipo utilizado y número de versión del método.</p>
+                <hr>
+                <p>### 🔹 Almacenamiento y protección</p>
+                <p>Los registros deben guardarse en lugares seguros, protegidos del deterioro, la humedad, el calor, el borrado accidental o el acceso no autorizado.</p>
+                <p><strong>Ejemplo:</strong> Archivos digitales con permisos controlados; registros en papel en archivadores con llave.</p>
+                <hr>
+                <p>### 🔹 Copia de seguridad</p>
+                <p>Este es vital especialmente en registros digitales. Si el servidor falla, la información debe estar respaldada.</p>
+                <p><strong>Ejemplo:</strong> Copias automáticas diarias en un servidor secundario o en un entorno cloud seguro.</p>
+                <hr>
+                <p>### 🔹 Archivo y recuperación</p>
+                <p>No basta con almacenar; ¡deben poder recuperarse fácilmente! Nada de cajas de cartón sin etiquetas o carpetas digitales interminables.</p>
+                <p><strong>Ejemplo:</strong> Sistema de archivo con nomenclatura estandarizada y buscador interno.</p>
+                <hr>
+                <p>### 🔹 Tiempo de conservación</p>
+                <p>Debe definirse cuánto tiempo se guardan los registros, y ese tiempo debe ser <strong>coherente con obligaciones contractuales</strong>, requisitos regulatorios o necesidades técnicas.</p>
+                <p><strong>Ejemplo:</strong> Registros de ensayos críticos conservados por 5 años; registros de calibración por el intervalo en uso más dos ciclos adicionales.</p>
+                <hr>
+                <p>### 🔹 Disposición</p>
+                <p>Cuando ya no se necesitan, deben eliminarse de forma controlada, especialmente si contienen información confidencial.</p>
+                <p><strong>Ejemplo:</strong> Triturado de documentos en papel; borrado seguro de registros digitales.</p>
+                <hr>
+                <p>### 🔹 Acceso coherente con la confidencialidad</p>
+                <p>El acceso no puede ser libre; debe alinearse con acuerdos de confidencialidad y necesidad de uso.</p>
+                <p><strong>Ejemplo:</strong> Solo personal autorizado puede ver resultados antes de su liberación.</p>
+                <hr>
+                <p>### 🔹 Disponibilidad fácil</p>
+                <p>No sirve tener registros súper protegidos pero imposibles de encontrar. Deben estar accesibles cuando se requieran.</p>
+                <p><strong>Ejemplo:</strong> Auditor pide un registro de calibración: debe recuperarse en segundos o minutos, no en una tarde.</p>
+                <hr>
+                <p>Y atención a la nota: el apartado <strong>7.5</strong> incluye requisitos adicionales para los registros técnicos, como trazabilidad, corrección de registros, registro inmediato, etc. ¡Muy importante enlazar ambos requisitos en la implementación!</p>
+                <p>Consejo para una implementación eficaz:</p>
+                <p>– Define una <strong>política de gestión de registros</strong> clara y aplicable.</p>
+                <p>– Usa herramientas digitales para minimizar el riesgo de pérdida.</p>
+                <p>– Capacita al personal en cómo completar, guardar y recuperar registros.</p>
+                <p>– Realiza auditorías internas enfocadas exclusivamente en trazabilidad y conservación de registros.</p>
+                <p>– Mantén una matriz donde se especifique tiempo de retención y forma de eliminación para cada tipo de registro.</p>
+                <p>Nota importante:</p>
+                <p>Un sistema de gestión puede estar perfectamente documentado, pero si los registros son débiles, inconsistentes o ilegibles… el laboratorio pierde credibilidad técnica. Los registros son, literalmente, la <strong>columna vertebral</strong> del cumplimiento.</p>
+                <p>Y para cerrar este episodio, nuestra frase poderosa del día:</p>
+                <p><strong>“Los registros son la memoria del laboratorio; cuidarlos es proteger la confianza.”</strong></p>
+                <p>Gracias por acompañarnos en este episodio de “ISO diecisiete mil veinticinco en acción”. ¡Nos escuchamos en el siguiente capítulo para seguir transformando la norma en acciones concretas y efectivas!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Controlar el ciclo de vida de registros</h3>
+                <p>El laboratorio necesita recuperar un registro antiguo sin exponer datos confidenciales.</p>
+                <ol>
+                    <li>Define un plazo, un permiso de acceso y una prueba de recuperación.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Qué controles contempla el requisito?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo numeración de archivos.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Únicamente impresión y firma.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Identificación, almacenamiento, protección, respaldo, recuperación, conservación y disposición.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué orienta el tiempo de conservación?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Las obligaciones contractuales pertinentes.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Un mismo plazo arbitrario para todos.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> La facilidad para liberar espacio.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué debe respetar el acceso?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> La preferencia de compartir con cualquiera.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Los compromisos de confidencialidad.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Solo la disponibilidad de la impresora.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué diferencia respaldo y recuperación?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Ambos consisten solo en nombrar archivos.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> El respaldo elimina la necesidad de probar acceso.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Crear una copia frente a poder restituir la información.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué evidencia apoya el control?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Una recuperación exitosa por una persona autorizada.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Una copia que nadie puede abrir.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Una lista sin relación con los registros.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-8"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="127.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="129.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

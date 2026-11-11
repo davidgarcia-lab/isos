@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 6.5.1 de ISO/IEC 17025:2017 para vincular resultados con una referencia.">
+    <title>Clase 42 · 6.5.1 Trazabilidad metrológica | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 6 <span>·</span> Clase 42</p>
+        <h1>6.5.1 Trazabilidad metrológica</h1>
+        <p class="resumen">Aplica el apartado 6.5.1 de ISO/IEC 17025:2017 para vincular resultados con una referencia.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>La trazabilidad vincula un resultado con una referencia apropiada.</li>
+                    <li>La cadena es documentada e ininterrumpida.</li>
+                    <li>Cada calibración aporta incertidumbre.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para vincular resultados con una referencia.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                <iframe title="Audio del apartado 6.5.1 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/4ltxGus1glPi9Ia7uMD1uY" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”, el espacio donde la norma ISO/IEC 17025:2017 cobra vida. Hoy nos sumergimos en el capítulo 6.5 “Trazabilidad metrológica”, y más concretamente en el requisito 6.5.1, que asegura que los resultados del laboratorio estén respaldados metrológicamente.</p>
+                <p>Así es. Porque si no tienes trazabilidad metrológica, tus resultados pueden perder su validez o comparabilidad. Vamos a leer textualmente el requisito 6.5.1 (incluidas sus notas) y luego lo comentamos, lo explicamos y damos ejemplos para que puedas aplicarlo en tu sistema de laboratorio.</p>
+                <p>Muy bien. Aquí va:</p>
+                <blockquote>
+                <p>“El laboratorio debe establecer y mantener la trazabilidad metrológica de los resultados de sus mediciones por medio de una cadena ininterrumpida y documentada de calibraciones, cada una de las cuales contribuye a la incertidumbre de medición, vinculándolos con la referencia apropiada.</p>
+                <p><strong>NOTA 1.</strong> En la Guía ISO/IEC 99, se define trazabilidad metrológica como la “propiedad de un resultado de medición por la cual el resultado puede relacionarse con una referencia mediante una cadena ininterrumpida y documentada de calibraciones, cada una de las cuales contribuye a la incertidumbre de medición”.</p>
+                <p><strong>NOTA 2.</strong> Para información adicional sobre trazabilidad metrológica, véase el Anexo A.” [Transparencia+1](https://transparencia.produce.gob.pe/images/stories/Repositorio/transparencia/proyectos-de-inversion/niveles-de-servicio/2021/ITP/NC/NTP_ISO_IEC_17025_2017.pdf?utm_source=chatgpt.com)</p>
+                </blockquote>
+                <p>Excelente. Ahora vamos a comentar técnicamente este requisito.</p>
+                <p>Primero, “establecer y mantener”: eso implica que no basta con calibrar una sola vez, sino que el laboratorio debe tener un procedimiento continuo que asegure que los equipos, instrumentos o métodos usados en las mediciones están conectados a un patrón o referencia, en todo momento relevante.</p>
+                <p>Segundo, “cadena ininterrumpida y documentada de calibraciones”: significa que desde el patrón de referencia (por ejemplo, un patrón nacional o internacional) hasta el equipo que efectúa la medición, no puede haber saltos sin trazabilidad o sin documentación. Cada paso debe estar registrado.</p>
+                <p>Tercero, “cada una de las cuales contribuye a la incertidumbre de medición”: aquí se señala que cada calibración de la cadena añade una parte a la incertidumbre global del resultado. Por ejemplo, si calibras un medidor, el certificado de calibración tendrá una incertidumbre; esa incertidumbre se incorpora al cálculo de tu incertidumbre de medición.</p>
+                <p>Finalmente, “vinculándolos con la referencia apropiada”: la referencia apropiada puede ser el sistema internacional de unidades (SI) o algún patrón nacional reconocido, o algún material de referencia certificado. El laboratorio tiene que vincularse a esa referencia para que los resultados sean válidos y reconocibles.</p>
+                <p>Perfecto. Ahora algunos ejemplos de cómo aplicar este requisito en el sistema de un laboratorio:</p>
+                <p>- Ejemplo 1: Un laboratorio de ensayos de masas usa una balanza analítica. Para asegurar trazabilidad, la balanza está calibrada por un organismo acreditado, y el certificado muestra que fue calibrada contra un patrón de masa nacional, que a su vez estaba trazable al kilogramo del SI. El laboratorio guarda el certificado, documenta la fecha de calibración, la incertidumbre, y la próxima fecha de calibración. Así se mantiene la cadena documentada.<br>
+- Ejemplo 2: Para una medición química de concentración, se utiliza un pipeta volumétrica calibrada. Esa pipeta fue calibrada y su certificado indica el volumen y la incertidumbre. Además, el laboratorio utiliza un material de referencia certificado para la dilución, cuyo valor está trazable a un patrón reconocible. Eso asegura que la concentración medida tiene trazabilidad metrológica.<br>
+- Ejemplo 3: En un caso donde la magnitud medida no puede trazarse directamente al SI (por ejemplo, una característica específica de un medio biológico sin patrón internacional), el laboratorio documenta una referencia interna aceptada o un método de consenso y demuestra la cadena de calibraciones desde un patrón primario hasta su instrumento. (Esto enlaza con 6.5.3 de la norma). [Transparencia+1](https://transparencia.produce.gob.pe/images/stories/Repositorio/transparencia/proyectos-de-inversion/niveles-de-servicio/2021/ITP/NC/NTP_ISO_IEC_17025_2017.pdf?utm_source=chatgpt.com)</p>
+                <p>Ahora “Consejos para una eficaz implementación / Notas importantes”:</p>
+                <p>- Asegúrate de tener un procedimiento documentado de calibración y trazabilidad que incluya: identificación de los patrones, los intervalos de calibración, responsabilidades, registro de los resultados, incertidumbre asociada, y verificación periódica.<br>
+- Mantén un registro de cada calibración: certificado, fecha, próxima calibración, incertidumbre, el responsable.<br>
+- Verifica que el proveedor de calibración sea competente y acreditado o que su cadena de trazabilidad esté demostrada. Si usas un proveedor que no lo es, asegúrate de tener evidencia de competencia. [acreditacion.gob.ec+1](https://www.acreditacion.gob.ec/wp-content/uploads/2025/05/PL01-R09-Politica-sobre-trazabilidad-de-las-mediciones.pdf?utm_source=chatgpt.com)<br>
+- Incluye la incertidumbre de cada paso en tu presupuesto de incertidumbre de medición, de modo que la contribución de cada calibración sea considerada.<br>
+- Realiza revisiones periódicas para asegurar que la cadena sigue vigente: patrones actualizados, certificados vigentes, condiciones de uso de equipos, sin saltos en la trazabilidad.</p>
+                <p>Nota importante: la trazabilidad metrológica no se limita solo al equipo, sino también a materiales de referencia, métodos, condiciones ambientales, etc. Y la cadena debe ser <strong>ininterrumpida</strong>, lo que significa que no puede faltar un eslabón importante que relacione tu instrumento con la referencia. Sin esa cadena, la trazabilidad se debilita.</p>
+                <p>Exactamente. Y un pequeño recordatorio final para la reflexión: cuando tus resultados tienen trazabilidad metrológica sólida, tu laboratorio puede entregar resultados con confianza, comparables a nivel nacional e internacional, y eso eleva su reputación y credibilidad.</p>
+                <p>Y para cerrar dejamos una frase motivadora: <em>“La trazabilidad metrológica no es solo un requisito: es la huella invisible que conecta tu laboratorio con el mundo de la medida confiable.”</em></p>
+                <p>Gracias por acompañarnos en este episodio de “ISO diecisiete mil veinticinco en acción”. ¡Hasta la próxima, comunidad de la calidad!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Vincular resultados con una referencia</h3>
+                <p>Se debe demostrar la trazabilidad de un resultado de medición.</p>
+                <ol>
+                    <li>Dibuja los eslabones que comprobarías y explica qué pasaría si uno falta.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué hace trazable el resultado?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Una cadena ininterrumpida y documentada de calibraciones hasta una referencia apropiada.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Un certificado aislado sin vínculo.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> El número de serie del instrumento por sí solo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué aporta cada calibración de la cadena?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Una garantía de incertidumbre cero.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Una contribución a la incertidumbre de medición.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo una fecha de archivo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué se vincula a la referencia?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Solo el inventario.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> La política institucional.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> El resultado de medición.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué falla si falta un eslabón documentado?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> No puede demostrarse la continuidad de la cadena.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> La cadena gana precisión automáticamente.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Solo cambia el formato.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué diferencia trazabilidad metrológica de historial de mantenimiento?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Ambas son solo una lista de reparaciones.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> La primera enlaza el resultado con una referencia mediante calibraciones.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> El historial sustituye la cadena.</label>
+                    </fieldset>
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-6"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="41.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="43.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

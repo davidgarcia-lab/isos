@@ -35,6 +35,18 @@ button, textarea, input { font: inherit; }
 .etiqueta, .rotulo, .actividad-tipo { color: var(--cobre-oscuro); font-size: .66rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
 .encabezado-clase h1 { max-width: 780px; margin: 9px 0 0; color: var(--carbon); font-family: Lora, Georgia, serif; font-size: clamp(2.15rem,4.7vw,3.65rem); line-height: 1.08; letter-spacing: -.05em; }
 .resumen { max-width: 690px; margin: 15px 0 0; color: var(--suave); font-size: .9rem; }
+
+.franja-curso, .cabecera.cabecera-curso {
+    color: var(--blanco);
+    background: var(--color-spotify, var(--carbon));
+}
+.franja-curso { padding-block: 10px; font-size: clamp(1.25rem, 4vw, 1.7rem); font-weight: 800; }
+.nombre-curso { margin: 0 0 6px; color: var(--cobre-oscuro); font-size: clamp(1.65rem, 5vw, 2.5rem); font-weight: 800; line-height: 1.15; }
+.encabezado-clase .titulo-dos-niveles { font-size: clamp(1.75rem, 4vw, 2.65rem); }
+.cabecera-curso .marca { color: inherit; font-size: clamp(1.05rem, 4vw, 1.7rem); }
+.cabecera-curso .navegacion { flex-wrap: wrap; gap: 4px 16px; padding-block: 8px; }
+.cabecera-curso .navegacion nav, .cabecera-curso .navegacion nav a:hover { color: inherit; }
+.cabecera-curso .navegacion nav a:hover { text-decoration: underline; }
 .enlace-spotify { display: inline-flex; align-items: center; gap: 9px; padding: 10px 14px; color: var(--carbon); border: 1px solid #dcc8ba; border-radius: 8px; background: var(--cobre-claro); font-size: .75rem; font-weight: 800; white-space: nowrap; transition: .18s ease; }
 .enlace-spotify:hover { transform: translateY(-2px); background: #ead8cb; }
 .enlace-spotify span { color: var(--cobre); font-size: .62rem; }
@@ -149,6 +161,7 @@ button, textarea, input { font: inherit; }
 @media (max-width: 680px) {
     .contenedor { width: min(calc(100% - 24px), var(--ancho)); }
     .navegacion nav > a:not(.inicio) { display: none; }
+    .cabecera-curso .navegacion nav > a { display: inline; }
     .encabezado-clase { padding-block: 25px 30px; }
     .encabezado-clase h1 { font-size: clamp(2rem,10vw,3rem); }
     .estudio { padding-block: 30px 45px; }

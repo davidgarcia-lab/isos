@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.6.1 de ISO/IEC 17025:2017 para identificar contribuciones a la incertidumbre.">
+    <title>Clase 76 · 7.6.1 Evaluación de la incertidumbre de medición | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 76</p>
+        <h1>7.6.1 Evaluación de la incertidumbre de medición</h1>
+        <p class="resumen">Aplica el apartado 7.6.1 de ISO/IEC 17025:2017 para identificar contribuciones a la incertidumbre.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>La incertidumbre considera contribuciones significativas.</li>
+                    <li>El muestreo puede ser una fuente relevante.</li>
+                    <li>La evaluación requiere un fundamento revisable.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para identificar contribuciones a la incertidumbre.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola comunidad de la calidad! Bienvenidos a un nuevo episodio de “ISO diecisiete mil veinticinco en acción”, el podcast donde los requisitos complejos se convierten en conversaciones claras, técnicas y con un toque de alegría. Hoy entramos en un tema que intimida a muchos laboratorios, pero que es absolutamente esencial para demostrar competencia: <strong>la incertidumbre de medición</strong>.</p>
+                <p>Exactamente. Si hay un concepto que separa a un laboratorio acreditado de uno que solo “mide porque sí”, es su capacidad para <strong>identificar, evaluar y controlar la incertidumbre</strong>. Así que, como es tradición, vamos a leer textualmente el requisito <strong>7.6.1</strong>:</p>
+                <p>│ <strong>7.6.1</strong> <em>Los laboratorios deben identificar las contribuciones a la incertidumbre de medición. Cuando se evalúa la incertidumbre de medición, se deben tener en cuenta todas las contribuciones que son significativas, incluidas aquellas que surgen del muestreo, utilizando los métodos apropiados de análisis.</em> │</p>
+                <p>¡Directo y profundo! El requisito dice que el laboratorio debe <strong>identificar todas las contribuciones</strong> a la incertidumbre de medición. Esto significa que no podemos quedarnos con una lista “genérica” o con lo que creemos que influye… sino que debemos identificar <strong>todas</strong> las fuentes significativas.</p>
+                <p>Y aquí hay una joya que muchos laboratorios pasan por alto: la norma incluye explícitamente <strong>la incertidumbre que surge del muestreo</strong>. ¡Sí! Porque la variabilidad del muestreo puede ser incluso mayor que la del propio método analítico. Si el laboratorio realiza muestreo, debe considerar esa contribución dentro del cálculo global.</p>
+                <p>La idea central es que la incertidumbre de medición debe representar la <strong>realidad del proceso de medición</strong>. Factores que pueden ser significativos incluyen:</p>
+                <p>- Repetibilidad del método<br>
+- Resolución del instrumento<br>
+- Exactitud y calibración de patrones<br>
+- Variabilidad del operador<br>
+- Condiciones ambientales<br>
+- Correcciones aplicadas<br>
+- Comportamiento del material o muestra<br>
+- ¡Y, como dijimos, el muestreo!</p>
+                <p>Para evaluarla, el laboratorio debe usar “métodos apropiados de análisis”, lo cual en términos prácticos significa:</p>
+                <p>- El <strong>GUM (Guía para la Expresión de la Incertidumbre de Medición)</strong>, si aplica.<br>
+- Métodos estadísticos robustos.<br>
+- Repeticiones internas.<br>
+- Estudios de precisión.<br>
+- Datos de validación.<br>
+- Metrología bayesiana o Monte Carlo cuando corresponda.</p>
+                <p>Vamos con ejemplos prácticos:</p>
+                <p>- En determinación de pH, las contribuciones pueden provenir de la calibración del electrodo, la repetibilidad de la lectura, la estabilidad del instrumento y la temperatura.<br>
+- En calibración de masas, entran factores como deriva de la balanza, empuje del aire, repetibilidad, resolución y trazabilidad de las pesas patrón.<br>
+- En análisis microbiológico, aunque la incertidumbre se expresa distinto, también se considera variabilidad del conteo, preparación de diluciones, manejo del operador, etc.</p>
+                <p>Y un ejemplo clave de muestreo:</p>
+                <p>Si un laboratorio analiza concentración de contaminantes en suelos, debe considerar que diferentes puntos pueden tener variaciones significativas. Esa variabilidad <strong>no es un error</strong>, es parte inherente del proceso… y debe incluirse en la incertidumbre.</p>
+                <p>Consejos de consultor experto para implementar este requisito:</p>
+                <p>- No “inventen” incertidumbre: basen todo en <strong>datos reales del laboratorio</strong>.<br>
+- Documenten claramente el modelo de incertidumbre: entradas, valores, fuentes y justificación.<br>
+- Revisen periódicamente la incertidumbre, especialmente si cambia un método, equipo o condición operacional.<br>
+- No se compliquen de más: la incertidumbre debe ser proporcional a la complejidad del ensayo.<br>
+- Aseguren que el personal entienda la incertidumbre como una herramienta de calidad, no como una carga.</p>
+                <p>Nota importante: la incertidumbre no es una calificación de “bueno o malo”, sino una <strong>medida de confianza</strong>. Un laboratorio competente no oculta incertidumbre; la cuantifica, la entiende y la comunica.</p>
+                <p>Y cerramos este episodio con la reflexión del día:</p>
+                <p><strong>“La incertidumbre no es duda; es claridad sobre cuánto podemos confiar en un resultado.”</strong></p>
+                <p>Gracias por estar con nosotros en “ISO diecisiete mil veinticinco en acción”. ¡Nos escuchamos en el próximo episodio, amantes de la metrología y la confiabilidad!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Identificar contribuciones a la incertidumbre</h3>
+                <p>Un resultado depende del instrumento y del muestreo.</p>
+                <ol>
+                    <li>Identifica dos fuentes y justifica por qué tendrían un efecto significativo.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="b">
+                        <legend>1. ¿Qué contribuciones se consideran?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo las del instrumento más caro.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Todas las significativas.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Solo las que mejoran el resultado.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>2. ¿Se considera el muestreo?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Nunca forma parte de la incertidumbre.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Solo si el cliente lo menciona en la factura.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Sí, cuando aporta una contribución significativa.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>3. ¿Qué orienta la selección de contribuciones?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Su efecto en el resultado y la información pertinente.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> La cantidad de formularios.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> El orden en que se imprimieron.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>4. ¿Qué riesgo crea omitir una fuente importante?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Eliminar la variación real.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Subestimar la incertidumbre.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Mejorar la trazabilidad.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>5. ¿Qué evidencia permite revisar la evaluación?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Solo el resultado numérico final.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> La fecha de compra del equipo.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Un listado justificado de fuentes, datos y contribuciones.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="75.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="77.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

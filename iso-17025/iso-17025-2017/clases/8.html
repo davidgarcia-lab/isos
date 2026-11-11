@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 4.2.3 de ISO/IEC 17025:2017 para proteger información recibida de terceros.">
+    <title>Clase 08 · 4.2.3 Confidencialidad | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 4 <span>·</span> Clase 08</p>
+        <h1>4.2.3 Confidencialidad</h1>
+        <p class="resumen">Aplica el apartado 4.2.3 de ISO/IEC 17025:2017 para proteger información recibida de terceros.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Los datos sobre el cliente provenientes de terceros son confidenciales.</li>
+                    <li>La identidad de la fuente merece protección propia.</li>
+                    <li>La divulgación de esa identidad depende de su acuerdo.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para proteger información recibida de terceros.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                <iframe title="Audio del apartado 4.2.3 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/2fkAgCjwzcLbPz1o5Omnya" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos nuevamente a <strong>“ISO diecisiete mil veinticinco en acción”</strong>, el podcast donde cada requisito se convierte en un diálogo claro, dinámico y lleno de ejemplos prácticos. Hoy seguimos avanzando en el apartado de <strong>Confidencialidad</strong>, y llegamos a un requisito que suele pasar desapercibido, pero es absolutamente clave: el <strong>4.2.3</strong>.</p>
+                <p>Así es. Este requisito toca un tema delicado: cuando el laboratorio recibe información sobre el cliente… ¡pero no del cliente! Y como siempre, vamos a comenzar leyendo <strong>textualmente</strong> el requisito tal como aparece en la norma:</p>
+                <p><strong>“4.2.3 La información acerca del cliente, obtenida de fuentes diferentes del cliente (por ejemplo, una persona que presenta una queja, los organismos reglamentarios) debe ser confidencial entre el cliente y el laboratorio. El proveedor (fuente) de esta información debe mantenerse como confidencial por parte del laboratorio y no debe compartirse con el cliente, a menos que se haya acordado con la fuente.”</strong></p>
+                <p>Este requisito es una verdadera joya porque establece una doble capa de confidencialidad. La información sobre el cliente puede venir de muchas fuentes externas: un quejoso, un organismo regulador, otra empresa, incluso un auditor externo… y la norma exige proteger esa información y la identidad de quien la proporciona.</p>
+                <p>Exacto. Pongamos esto en contexto con un ejemplo muy común: un tercero presenta una <strong>queja</strong> sobre el servicio brindado a un cliente. La persona que se queja puede aportar datos importantes sobre desempeño, errores o problemas. El laboratorio debe gestionar esa queja, pero <strong>no puede decirle al cliente quién fue el que la presentó</strong>, a menos que la fuente autorice revelarlo.</p>
+                <p>Otro ejemplo típico: un organismo regulador puede informar al laboratorio sobre un posible incumplimiento del cliente, como una falsificación de documentos, un mal manejo de muestras o prácticas indebidas. El laboratorio puede necesitar actuar, pero <strong>no puede revelar al cliente de dónde provino esa información</strong>, salvo autorización expresa del regulador.</p>
+                <p>También puede pasar en auditorías internas o externas, cuando un auditor menciona información sensible del cliente obtenida de otras áreas. Esa información también debe considerarse confidencial.</p>
+                <p>Nota importante: Este requisito protege tanto al cliente como a la fuente. Y sobre todo, protege la integridad del proceso de quejas y la relación del laboratorio con organismos regulatorios. Si un tercero confía información al laboratorio, debe tener la seguridad de que no será expuesto.</p>
+                <p>Y es esencial que el laboratorio tenga procedimientos claros que definan:</p>
+                <p>- Cómo manejar información proveniente de terceros.<br>
+- Cómo documentarla sin revelar innecesariamente la fuente.<br>
+- Cómo comunicar al cliente solo lo necesario para actuar, sin comprometer la confidencialidad.<br>
+- Cómo registrar autorizaciones cuando la fuente permite ser identificada.</p>
+                <p>Consejo para una implementación eficaz:</p>
+                <p>Cuando reciban información de terceros, registren por separado <strong>la información</strong> y <strong>la identidad de la fuente</strong>, y asegúrense de que solo personal autorizado tenga acceso. Es algo que los auditores valoran muchísimo.</p>
+                <p>Y otro consejo práctico: incluyan este tema en la capacitación anual de confidencialidad. Muchos empleados piensan que si el cliente pregunta “¿quién dijo eso?”, deben responder. ¡Y no! La norma protege la identidad de la fuente.</p>
+                <p>En pocas palabras, este requisito asegura que el laboratorio sea un espacio seguro para el flujo de información sensible, tanto para el cliente como para quien aporta datos relevantes.</p>
+                <p>Y cerramos con nuestra frase motivadora de hoy:</p>
+                <p><strong>“La confianza se construye cuando cada voz es protegida con integridad y responsabilidad.”</strong></p>
+                <p>¡Gracias por acompañarnos en otro episodio de <strong>“ISO diecisiete mil veinticinco en acción”</strong>! ¡Nos escuchamos en el próximo!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Proteger información recibida de terceros</h3>
+                <p>Una autoridad aporta datos sobre un cliente y pide reserva.</p>
+                <ol>
+                    <li>Propón cómo separarías los datos y quién podría consultar cada parte.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Cómo se trata la información de terceros sobre el cliente?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Como material público por venir de un tercero.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Como dato que se elimina de inmediato.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Como confidencial entre cliente y laboratorio.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Cómo se trata la identidad de la fuente?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Se mantiene confidencial salvo acuerdo de la fuente.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Se revela automáticamente al cliente.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Se publica junto al resultado.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué permite comunicar la identidad al cliente?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Que el cliente lo solicite sin más.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Que la fuente lo acepte.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Que el informe ya esté cerrado.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué práctica ayuda a protegerla?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Guardar ambos en una carpeta pública.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Añadir la fuente al informe por defecto.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Separar la identidad de los datos y limitar el acceso.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué falla si se reenvía el aviso completo?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Puede revelarse la fuente sin autorización.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Se cumple automáticamente la confidencialidad.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Solo cambia el formato del registro.</label>
+                    </fieldset>
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-4"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="7.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="9.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

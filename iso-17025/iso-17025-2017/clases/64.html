@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.2.2.2 de ISO/IEC 17025:2017 para reevaluar cambios en métodos validados.">
+    <title>Clase 64 · 7.2.2.2 Validación de los métodos | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 64</p>
+        <h1>7.2.2.2 Validación de los métodos</h1>
+        <p class="resumen">Aplica el apartado 7.2.2.2 de ISO/IEC 17025:2017 para reevaluar cambios en métodos validados.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Todo cambio se evalúa por su influencia.</li>
+                    <li>La revalidación procede si afecta la inicial.</li>
+                    <li>La decisión debe basarse en evidencia técnica.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para reevaluar cambios en métodos validados.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                <iframe title="Audio del apartado 7.2.2.2 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/3QhHBxr2yVneode43uMALE" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a un nuevo episodio de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos avanzando en el fascinante mundo de la validación de métodos y llegamos a un requisito cortito… pero ¡poderosísimo! Hablamos del <strong>7.2.2.2</strong>, que aborda lo que sucede cuando un método validado se modifica.</p>
+                <p>Exacto. Este requisito evita que un método validado “se salga de control” sin que el laboratorio lo note. Y como siempre, vamos a leer el requisito <strong>textualmente</strong>:</p>
+                <p>│ <strong>7.2.2.2 Cuando se hacen cambios a un método validado, se debe determinar la influencia de estos cambios, y cuando se encuentre que éstos afectan la validación inicial, se debe realizar una nueva validación del método.</strong> │</p>
+                <p>¡Directo y certero! En una sola frase la norma dice: <em>si cambias el método, revisa si ese cambio afecta su desempeño… y si lo afecta, valida nuevamente</em>. Porque un método validado NO es válido para siempre; depende de que sus condiciones permanezcan constantes.</p>
+                <p>Técnicamente, este requisito implica un proceso de tres pasos:</p>
+                <p>1. <strong>Identificar el cambio</strong>: puede ser en equipos, reactivos, personal, parámetros, software, condiciones ambientales, procedimientos o incluso en la especificación del cliente.<br>
+2. <strong>Evaluar la influencia del cambio</strong>: análisis técnico para entender si puede afectar precisión, exactitud, sesgo, incertidumbre, límites de detección, robustez, etc.<br>
+3. <strong>Decidir si es necesaria una nueva validación (parcial o completa)</strong>, dependiendo del impacto.</p>
+                <p>Ejemplos prácticos —porque aquí es donde la cosa cobra vida:</p>
+                <p><strong>Ejemplo 1: Cambiar un reactivo crítico</strong></p>
+                <p>Un laboratorio que analiza nitrógeno Kjeldahl cambia el catalizador por uno de otra marca.</p>
+                <p>→ Esto puede alterar la recuperación, por lo que debe evaluarse y posiblemente validar nuevamente esa parte del método.</p>
+                <p><strong>Ejemplo 2: Cambiar equipo</strong></p>
+                <p>Un laboratorio de HPLC reemplaza su columna cromatográfica por un modelo diferente.</p>
+                <p>→ Esto puede modificar los tiempos de retención y separación, así que se deben evaluar parámetros críticos; si el desempeño cambia, toca validar.</p>
+                <p><strong>Ejemplo 3: Actualización del software del instrumento</strong></p>
+                <p>Un espectrofotómetro recibe una actualización que cambia la manera en que calcula curvas de calibración.</p>
+                <p>→ Evaluación obligatoria… ¡sobre todo en calibraciones!</p>
+                <p>También ocurre mucho que un laboratorio modifica un parámetro operativo “para que funcione mejor”: cambiar temperatura, tiempos, flujo, volumen, velocidad de agitación…</p>
+                <p>¿Qué dice la norma?</p>
+                <p>→ <strong>Evalúa si el cambio afecta la validación.</strong></p>
+                <p>→ Si la afecta, <strong>valida de nuevo</strong>.</p>
+                <p>Consejos para una implementación eficaz:</p>
+                <p>- Mantén un registro llamado <strong>“Control de cambios de métodos validados”</strong>.<br>
+- Define una matriz de impacto: leve, moderado, crítico.<br>
+- Si el impacto es leve (ej. cambio de lote de un reactivo no crítico), sólo documenta.<br>
+- Si es moderado, realiza pruebas parciales (precisión, robustez, etc.).<br>
+- Si es crítico, valida nuevamente todo lo necesario.<br>
+- Capacita al personal para que <strong>NINGÚN cambio se implemente sin análisis previo</strong>.<br>
+- Documenta tanto la evaluación del cambio como la decisión final.</p>
+                <p>Importante: validar nuevamente no es un castigo, es una herramienta para que el laboratorio siga confiando en su método y pueda demostrar esa confianza ante clientes y organismos de acreditación.</p>
+                <p>Y algo que siempre digo como consultor: “Si no evalúas los cambios, el método deja de ser tuyo… y se convierte en una lotería”.</p>
+                <p>Y con eso dejamos la frase motivadora del día:</p>
+                <p><strong>“Un método validado no se protege solo; requiere vigilancia y evaluación constante para mantener su confiabilidad.”</strong></p>
+                <p>¡Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Reevaluar cambios en métodos validados</h3>
+                <p>Se modifica un paso de un método ya validado.</p>
+                <ol>
+                    <li>Describe qué característica compararías para decidir si revalidar.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="b">
+                        <legend>1. ¿Qué se determina primero?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> El precio del nuevo formato.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> La influencia del cambio en la validación.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> La fecha de la próxima auditoría.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>2. ¿Cuándo se vuelve a validar?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Siempre que cambie una errata sin efecto.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Nunca si el método ya fue aprobado.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Cuando el cambio afecta a la validación inicial.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>3. ¿Qué evidencia ayuda a decidir?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Comparar el desempeño relevante antes y después del cambio.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Solo la cantidad de páginas nuevas.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> La fecha de compra del equipo.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>4. ¿Qué ocurre si el cambio no afecta la validación?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Debe eliminarse toda evidencia anterior.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Puede mantenerse la validación previa con fundamento.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Se aplica sin determinar su influencia.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>5. ¿Qué riesgo crea aplicar el cambio sin revisión?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Mejorar automáticamente el desempeño.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Cambiar solo la presentación.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Perder evidencia de aptitud para el uso previsto.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="63.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="65.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

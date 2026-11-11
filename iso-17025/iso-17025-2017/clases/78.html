@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.6.3 de ISO/IEC 17025:2017 para estimar incertidumbre en ensayos.">
+    <title>Clase 78 · 7.6.3 Evaluación de la incertidumbre de medición | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 78</p>
+        <h1>7.6.3 Evaluación de la incertidumbre de medición</h1>
+        <p class="resumen">Aplica el apartado 7.6.3 de ISO/IEC 17025:2017 para estimar incertidumbre en ensayos.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Los laboratorios de ensayo evalúan incertidumbre.</li>
+                    <li>Si no se puede evaluar rigurosamente, se estima.</li>
+                    <li>Los principios y el desempeño observado pueden apoyar la estimación.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para estimar incertidumbre en ensayos.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola comunidad de la calidad! Bienvenidos nuevamente a “ISO diecisiete mil veinticinco en acción”, el podcast donde desmenuzamos la norma con buen humor, ejemplos claros y mucha experiencia de laboratorio. Hoy continuamos en el apasionante capítulo de la <strong>incertidumbre de medición</strong>, y llegamos al requisito <strong>7.6.3</strong>, uno de los más comentados y a veces malinterpretados por los laboratorios de ensayo.</p>
+                <p>Exacto. Este es el requisito que aclara cómo deben abordar la incertidumbre los <strong>laboratorios que realizan ensayos</strong>, especialmente cuando el método no permite un cálculo riguroso. Así que, como siempre, vamos a leerlo textualmente, incluyendo sus notas:</p>
+                <p>│ <strong>7.6.3</strong> <em>Un laboratorio que realiza ensayos debe evaluar la incertidumbre de medición. Cuando el método de ensayo no permite una evaluación rigurosa de la incertidumbre de medición, se debe realizar una estimación basada en la comprensión de los principios teóricos o la experiencia práctica de la realización del método.</em></p>
+                <p><em>NOTA 1: En los casos en que un método de ensayo reconocido especifica límites para los valores de las principales fuentes de incertidumbre de medición, y especifica la forma de presentación de los resultados calculados, se considera que el laboratorio ha cumplido con el apartado 7.6.3 siguiendo el método de ensayo y las instrucciones relativas a los informes.</em></p>
+                <p><em>NOTA 2: Para un método en particular en el que la incertidumbre de medición de los resultados se haya establecido y verificado, no se necesita evaluar la incertidumbre de medición para cada resultado, si el laboratorio puede demostrar que los factores críticos de influencia identificados están bajo control.</em></p>
+                <p><em>NOTA 3: Para información adicional, véase la Guía ISO/IEC 98-3, la Norma ISO 21748 y la serie de Normas ISO 5725.</em> │</p>
+                <p>¡Qué requisito tan completo! Vamos paso a paso. Primero: <strong>todo laboratorio que realiza ensayos debe evaluar la incertidumbre</strong>, sin excepción. No importa si es microbiología, química, física, materiales, alimentos o ambiental.</p>
+                <p>Pero aquí viene la parte interesante: la norma reconoce que no todos los métodos permiten una <strong>evaluación rigurosa</strong> —como sí ocurre en calibración—. En esos casos, permite una <strong>estimación</strong> basada en principios teóricos o en la experiencia del laboratorio. Esto se conoce comúnmente como <em>“estimación razonada de la incertidumbre”</em>.</p>
+                <p>Esto significa que, si el método no permite hacer un análisis matemático robusto, el laboratorio igual debe identificar las fuentes principales: repetibilidad, variabilidad del operador, condiciones ambientales, preparación de la muestra, instrumentación, etc., y estimar su efecto global.</p>
+                <p>Y ahora vamos con las notas, que son oro puro:</p>
+                <p><strong>NOTA 1:</strong> Si el método de ensayo reconocido (por ejemplo, EPA, ISO, ASTM) ya establece límites de incertidumbre o define cómo se presentan los resultados, el laboratorio cumple simplemente <strong>siguiendo el método</strong>. No necesita reinventar la rueda.</p>
+                <p><strong>NOTA 2:</strong> Si el laboratorio ya verificó y estableció la incertidumbre para un método —por ejemplo, mediante validación, estudios de repetibilidad y reproducibilidad— <strong>no necesita recalcular la incertidumbre cada vez</strong>, siempre que mantenga bajo control los factores críticos de influencia.</p>
+                <p>Es decir, si tienes controlado el proceso, la incertidumbre es estable y confiable. Y eso es una buena noticia para los laboratorios: evita cálculos repetitivos innecesarios.</p>
+                <p>La <strong>NOTA 3</strong> nos manda a referencias esenciales: la Guía ISO/IEC 98-3 (el famoso GUM), ISO 21748 para evaluación de incertidumbre a partir de datos de precisión, y la serie ISO 5725 sobre exactitud y precisión. Estas normas son la base técnica internacional.</p>
+                <p>Vamos con ejemplos prácticos:</p>
+                <p>- <strong>Microbiología:</strong> No se calcula incertidumbre numérica tradicional, pero se estima considerando variabilidad en conteos, repetibilidad de diluciones y técnica analítica.<br>
+- <strong>Métodos EPA o Standard Methods:</strong> Si el método ya define límites y requisitos de calidad, el laboratorio cumple siguiendo esos criterios.<br>
+- <strong>Ensayos fisicoquímicos:</strong> Por ejemplo, determinación de humedad por estufa: se consideran variaciones en masa, resolución de la balanza y repetibilidad del operador.<br>
+- <strong>Ensayos destructivos en materiales:</strong> Se estima incertidumbre derivada de la variación de espécimen, carga aplicada y precisión del equipo.</p>
+                <p>Consejos técnicos para implementar el 7.6.3:</p>
+                <p>- Documenten una <strong>metodología coherente</strong> para estimar incertidumbre.<br>
+- Aseguren que la estimación esté basada en <strong>datos reales</strong>: repetibilidad, controles de calidad, validación, ensayos intercomparativos.<br>
+- Mantengan una <strong>lista clara de fuentes de incertidumbre</strong> para cada método.<br>
+- Capaciten al personal para entender incertidumbre como una herramienta de confiabilidad, no como un requisito intimidante.</p>
+                <p>Nota importante de consultor experto: en auditorías, la mayoría de no conformidades en incertidumbre ocurren cuando el laboratorio dice “mi método no requiere incertidumbre” o “mi instrumento ya reporta incertidumbre”. ¡Error! La norma exige siempre algún tipo de evaluación, aunque sea estimada.</p>
+                <p>Y cerramos este episodio con la reflexión del día:</p>
+                <p><strong>“La incertidumbre no complica la medición; la ilumina.”</strong></p>
+                <p>Gracias por acompañarnos en “ISO diecisiete mil veinticinco en acción”. ¡Nos escuchamos en el próximo episodio, amantes de la confiabilidad y del análisis metrológico!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Estimar incertidumbre en ensayos</h3>
+                <p>Un método de ensayo no admite una evaluación rigurosa de incertidumbre.</p>
+                <ol>
+                    <li>Describe qué información usarías para fundamentar una estimación.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué debe hacer el laboratorio de ensayo?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Evaluar la incertidumbre de medición.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Omitirla por tratarse de un ensayo.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Calibrar al cliente.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué procede si no es posible evaluarla rigurosamente?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Asignar cero por defecto.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Estimar con principios teóricos o experiencia de desempeño.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Copiar un valor ajeno sin justificar.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué aporta la experiencia práctica?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Una exención de evaluar.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Un sustituto de todo fundamento.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Información sobre el desempeño del método en condiciones pertinentes.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué riesgo presenta una estimación sin base?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> No permite justificar la incertidumbre atribuida.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Hace más preciso el resultado.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Cumple por existir un número.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué se documenta para hacer revisable la estimación?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Solo el nombre del archivo.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Supuestos y evidencia utilizados.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Únicamente la fecha de facturación.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="77.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="79.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

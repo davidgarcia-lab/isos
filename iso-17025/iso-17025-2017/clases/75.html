@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.5.2 de ISO/IEC 17025:2017 para preservar la trazabilidad de cambios.">
+    <title>Clase 75 · 7.5.2 Registros técnicos | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 75</p>
+        <h1>7.5.2 Registros técnicos</h1>
+        <p class="resumen">Aplica el apartado 7.5.2 de ISO/IEC 17025:2017 para preservar la trazabilidad de cambios.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Las correcciones deben rastrearse al dato original.</li>
+                    <li>Se conservan versiones originales y modificadas.</li>
+                    <li>Se registra qué cambió, cuándo y quién lo hizo.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para preservar la trazabilidad de cambios.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola comunidad de la calidad! Bienvenidos nuevamente a “ISO diecisiete mil veinticinco en acción”, el podcast donde sacamos brillo a cada requisito de la norma con humor, técnica y experiencia. Hoy seguimos en el apartado <strong>7.5 Registros técnicos</strong>, y nos toca un requisito esencial para garantizar la transparencia y la trazabilidad documental: el <strong>7.5.2</strong>.</p>
+                <p>Exactamente. Este requisito es clave porque nos dice cómo deben manejarse <strong>las modificaciones</strong> en los registros técnicos. Nada de tachones misteriosos, correcciones sin explicación o cambios sin rastro. Así que vamos a leerlo textualmente como manda este podcast. Aquí viene:</p>
+                <p>│ <strong>7.5.2</strong> <em>El laboratorio debe asegurar que las modificaciones a los registros técnicos pueden ser trazables a las versiones anteriores o a las observaciones originales. Se deben conservar tanto los datos y archivos originales como los modificados, incluida la fecha de corrección, una indicación de los aspectos corregidos y el personal responsable de las correcciones.</em> │</p>
+                <p>¡Qué maravilla! La norma aquí nos dice, en otras palabras: <strong>no borres la evidencia, no reescribas la historia y no alteres registros sin dejar huella</strong>. Cada cambio debe ser completamente trazable.</p>
+                <p>Correcto. El requisito exige tres grandes elementos:</p>
+                <p>1. <strong>Trazabilidad a la versión anterior o a los datos originales.</strong></p>
+                <p>Esto significa que si corriges un registro —porque hubo un error, una aclaración o un ajuste— debe quedar claro qué decía antes y qué dice ahora.</p>
+                <p>2. <strong>Conservación de ambos registros: el original y el modificado.</strong></p>
+                <p>Nada de eliminar archivos ni tachar completamente datos. Se deben poder comparar versiones.</p>
+                <p>3. <strong>Detalles de la corrección:</strong><br>
+   - Fecha en que se hizo.<br>
+   - Qué se corrigió exactamente.<br>
+   - Quién autorizó o realizó la corrección.</p>
+                <p>En pocas palabras: <strong>control total de cambios</strong>. Esto es vital para auditorías, para investigaciones internas y para demostrar integridad técnica. Nada genera más desconfianza que un registro donde no se entiende quién corrigió qué o cuándo.</p>
+                <p>Ejemplos prácticos para aterrizarlo:</p>
+                <p>- <strong>En papel:</strong></p>
+                <p>Si un técnico anotó “2.51 g” pero luego se da cuenta de que la balanza marcaba “2.15 g”, no puede borrar. Debe tachar con una línea fina, escribir el valor correcto, fechar, firmar y anotar la razón: “Error de transcripción”.</p>
+                <p>- <strong>En software LIMS:</strong></p>
+                <p>Cada modificación debe generar una <em>versión nueva</em>, con histórico visible. Si alguien cambia una lectura, el sistema debe registrar automáticamente el usuario, la fecha y la naturaleza del cambio.</p>
+                <p>- <strong>En calibración:</strong></p>
+                <p>Si se recalcula la incertidumbre porque el técnico olvidó un factor ambiental, debe quedar registro del cálculo original y del cálculo corregido con explicación.</p>
+                <p>Consejo práctico de consultor experto:</p>
+                <p>Implementen <strong>políticas claras de corrección</strong>, incluyendo colores permitidos en registros físicos, prohibición de corrector líquido, controles de auditoría de cambios en software, y capacitaciones específicas para evitar errores de registro.</p>
+                <p>Y otra recomendación valiosa:</p>
+                <p>Realicen revisiones internas de registros con foco en modificaciones. Muchas veces allí se detectan fallas en la documentación antes de que lo haga el organismo de acreditación.</p>
+                <p>Nota importante: esta trazabilidad protege tanto al laboratorio como al cliente. Permite reconstruir la historia completa de cada registro, evita sospechas y fortalece la imparcialidad del proceso.</p>
+                <p>Y cerramos este episodio con la reflexión del día:</p>
+                <p><strong>“Un buen laboratorio no teme mostrar sus correcciones, porque cada corrección bien documentada es prueba de integridad.”</strong></p>
+                <p>Gracias por acompañarnos en “ISO diecisiete mil veinticinco en acción”. Nos escuchamos en el próximo episodio, ¡guardianes de la trazabilidad y la transparencia documental!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Preservar la trazabilidad de cambios</h3>
+                <p>Se corrige un dato original en una hoja de resultados.</p>
+                <ol>
+                    <li>Corrige el dato en un ejemplo sin perder el original.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué debe poder rastrearse?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> La modificación hasta la versión previa u observación original.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Solo el nombre del archivo nuevo.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> La siguiente revisión programada.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué versiones se conservan?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Solo la última versión.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Originales y modificadas.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo el original sin cambio.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué dato temporal se registra?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Solo la fecha de compra.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> La hora de publicación de la política.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> La fecha de la modificación.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué se identifica sobre el cambio?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Qué se modificó y quién lo hizo.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Solo quién imprimió el informe.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> El color de la celda.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué riesgo crea sobrescribir el original?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Aumenta automáticamente exactitud.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Impide reconstruir y verificar la corrección.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Elimina solo una copia sin valor.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="74.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="76.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

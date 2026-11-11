@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.11.4 de ISO/IEC 17025:2017 para asegurar requisitos en sistemas externos.">
+    <title>Clase 114 · 7.11.4 Control de los datos y la gestión de la información | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 114</p>
+        <h1>7.11.4 Control de los datos y la gestión de la información</h1>
+        <p class="resumen">Aplica el apartado 7.11.4 de ISO/IEC 17025:2017 para asegurar requisitos en sistemas externos.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>La gestión externa no elimina requisitos aplicables.</li>
+                    <li>El laboratorio comprueba el cumplimiento del proveedor.</li>
+                    <li>La evidencia debe corresponder a controles del servicio.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para asegurar requisitos en sistemas externos.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos avanzando con el fascinante —y cada vez más complejo— tema del <strong>control de los datos y la gestión de la información</strong>. Y llegamos a un requisito que se ha vuelto crítico en estos tiempos donde casi todo está en la nube o gestionado por terceros.</p>
+                <p>Exactamente. Hoy toca el <strong>7.11.4</strong>, un requisito que aclara qué pasa cuando el laboratorio <strong>no controla directamente</strong> su sistema de información, sino que lo gestiona un proveedor externo o se aloja fuera del sitio. Vamos a leerlo <em>textualmente</em>:</p>
+                <p>▌<strong>7.11.4 Cuando los sistemas de gestión de la información del laboratorio se gestionan y mantienen fuera del sitio o por medio de un proveedor externo, el laboratorio debe asegurar que el proveedor o administrador del sistema cumple todos los requisitos aplicables de este documento.</strong></p>
+                <hr>
+                <p>Este requisito es directo y contundente: <strong>aunque el sistema esté fuera del laboratorio, la responsabilidad sigue siendo del laboratorio</strong>. No importa si el LIMS lo tiene un proveedor en la nube, si los datos están alojados en servidores externos o si el mantenimiento lo hace un contratista. La responsabilidad de cumplimiento con ISO 17025 <strong>no se terceriza</strong>.</p>
+                <p>¡Tal cual! La norma te dice:</p>
+                <p>“Puedes externalizar el servicio, pero <strong>no puedes externalizar la responsabilidad</strong>.”</p>
+                <p>Esto implica que el laboratorio debe asegurarse de que el proveedor cumple con:</p>
+                <p>- Control de accesos,<br>
+- Respaldo y recuperación de datos,<br>
+- Protección contra pérdida o manipulación,<br>
+- Trazabilidad y bitácoras de auditoría,<br>
+- Integridad de la información,<br>
+- Controles de cambios y actualizaciones,<br>
+- Disponibilidad del sistema,<br>
+- Cumplimiento de requisitos de confidencialidad.</p>
+                <p>Ejemplo clásico:</p>
+                <p>Un laboratorio contrata un LIMS que está alojado completamente en la nube. El proveedor administra servidores, realiza actualizaciones y gestiona la seguridad. El laboratorio <strong>debe</strong> revisar que ese proveedor cumple requisitos como:</p>
+                <p>- Auditorías internas o externas,<br>
+- Controles de respaldo,<br>
+- Cumplimiento de normas de seguridad informática,<br>
+- Garantías sobre integridad de datos,<br>
+- Protocolos ante fallos,<br>
+- Disponibilidad contractual del sistema.</p>
+                <p>Si el proveedor no cumple, el laboratorio tampoco cumple… y ahí cae una no conformidad directa.</p>
+                <p>Aquí un punto importante que veo mucho en consultoría:</p>
+                <p>El laboratorio suele confiar ciegamente en el proveedor. Pero ISO 17025 exige <strong>evidencias</strong>. Por ejemplo:</p>
+                <p>- Contratos con cláusulas de seguridad,<br>
+- Certificaciones del proveedor (ISO 27001, SSAE16, etc.),<br>
+- Informes de validación del sistema,<br>
+- Registros de pruebas de recuperación,<br>
+- Políticas documentadas de protección de datos.</p>
+                <p>Otro ejemplo práctico:</p>
+                <p>Si el laboratorio guarda informes en un servidor externo administrado por el departamento de TI corporativo, la organización debe garantizar que TI cumpla los mismos requisitos: respaldos, control de acceso, integridad, logs de cambios, etc.</p>
+                <p>No basta con decir: “Lo maneja TI”.</p>
+                <p>Tiene que haber evidencia verificable.</p>
+                <p>Consejo de experto:</p>
+                <p>Para cumplir este requisito sin dolores de cabeza:</p>
+                <p>- Solicita al proveedor documentación formal de sus controles.<br>
+- Firma acuerdos de nivel de servicio (SLAs) que incluyan seguridad e integridad.<br>
+- Lleva a cabo revisiones periódicas del desempeño del proveedor.<br>
+- Exige evidencia de backups y prueba de restauración.<br>
+- Valida el sistema internamente antes de usarlo, incluso si está alojado fuera del sitio.<br>
+- Revisa que las actualizaciones del proveedor tengan control de cambios y validación.</p>
+                <p>Y lo menciono fuerte porque es una causa frecuente de no conformidad:</p>
+                <p><strong>Si no hay evidencia de que el laboratorio verificó que el proveedor cumple con ISO 17025, automáticamente se asume que el laboratorio NO cumple.</strong></p>
+                <p>Así que, queridos oyentes, este requisito nos deja una enseñanza clara: tener la información en la nube no te libera de responsabilidad… ¡solo te cambia el tipo de control que debes aplicar!</p>
+                <p>Cerramos este episodio con una frase que aplica perfecto:</p>
+                <p><strong>“Externalizar un servicio no significa externalizar la calidad.”</strong></p>
+                <p>¡Gracias por acompañarnos! Nos escuchamos en el siguiente episodio de “ISO diecisiete mil veinticinco en acción”.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Asegurar requisitos en sistemas externos</h3>
+                <p>El sistema de información se administra fuera del laboratorio.</p>
+                <ol>
+                    <li>Define un criterio contractual y una evidencia para verificarlo.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="a">
+                        <legend>1. ¿Qué debe asegurar el laboratorio?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Que el proveedor cumpla los requisitos aplicables.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Que el proveedor asuma toda responsabilidad del laboratorio.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Que la ubicación externa elimine los requisitos.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>2. ¿Qué debe revisarse en el servicio?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Solo el precio mensual.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Controles pertinentes de información, integridad y disponibilidad.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> El color de la interfaz.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>3. ¿Qué diferencia externalizar de renunciar al control?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> El contrato transfiere toda obligación.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> La ubicación determina que la norma no se aplica.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> El laboratorio conserva la obligación de asegurar cumplimiento.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>4. ¿Qué evidencia puede comprobar requisitos?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Acuerdos, evidencia del servicio y revisiones de su cumplimiento.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Una factura sin condiciones técnicas.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> La antigüedad del proveedor.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>5. ¿Qué procede ante una brecha del servicio?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Ignorarla porque ocurre fuera del sitio.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Evaluar su efecto y exigir acciones apropiadas.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> Esperar a renovar sin revisar.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="113.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="115.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Fondo observado en el reproductor compacto de la primera clase de cada curso. */
+[data-curso="9001"] { --color-spotify: #00558b; }
+[data-curso="22000"] { --color-spotify: #883b00; }
+[data-curso="14001"] { --color-spotify: #085818; }
+[data-curso="31000"] { --color-spotify: #3f575f; }
+[data-curso="37001"] { --color-spotify: #003058; }
+[data-curso="45001"] { --color-spotify: #002040; }
+[data-curso="17025"] { --color-spotify: #255585; }
+[data-curso="17020"] { --color-spotify: #2d5483; }
+
+[data-curso] {
+    --cobre: var(--color-spotify);
+    --cobre-oscuro: var(--color-spotify);
+    --cobre-claro: color-mix(in srgb, var(--color-spotify) 12%, white);
+    --carbon: color-mix(in srgb, var(--color-spotify) 74%, black);
+    --carbon-2: var(--color-spotify);
+    --marfil: color-mix(in srgb, var(--color-spotify) 4%, white);
+    --fondo: var(--marfil);
+    --borde: color-mix(in srgb, var(--color-spotify) 20%, white);
+    --tinte-curso: color-mix(in srgb, var(--color-spotify) 7%, white);
+    --luz-curso: color-mix(in srgb, var(--color-spotify) 22%, white);
+}
+
+.rejilla-rutas .ruta[data-curso] { border-inline-start: 4px solid var(--color-spotify); }
+.rejilla-rutas .ruta[data-curso]:hover { background: var(--tinte-curso); border-color: var(--color-spotify); }
+.rejilla-rutas .ruta[data-curso]:focus-visible { outline: 2px solid var(--color-spotify); outline-offset: 3px; }
+
+body[data-curso] .diploma-cabecera { background: color-mix(in srgb, var(--marfil) 94%, transparent); }
+body[data-curso] .diploma-portada { background: linear-gradient(130deg, var(--carbon), var(--color-spotify)); }
+body[data-curso] .diploma-miga span { color: var(--luz-curso); }
+body[data-curso] .diploma-etiqueta { color: var(--luz-curso); border-color: rgb(255 255 255 / 38%); background: rgb(255 255 255 / 10%); }
+body[data-curso] .diploma-ficha-icono { background: var(--luz-curso); }
+body[data-curso] .modulo-cabecera { background: linear-gradient(90deg, var(--cobre-claro), var(--marfil)); }
+body[data-curso] .modulo-cabecera:hover { background: linear-gradient(90deg, var(--borde), var(--tinte-curso)); }
+body[data-curso] .clase:hover { background: var(--marfil); }
+body[data-curso] .clase-play { border-color: var(--borde); }
+
+body[data-curso] .encabezado-clase { background: linear-gradient(120deg, var(--tinte-curso), white); }
+body[data-curso] .encabezado-clase .ruta { color: var(--color-spotify); }
+body[data-curso] :is(.ideas-clave, .enlace-spotify, .ejemplo) { border-color: var(--borde); }
+body[data-curso] :is(.ideas-clave, .objetivos, .ejemplo, .practica) { background: var(--tinte-curso); }
+body[data-curso] .enlace-spotify:hover { background: var(--borde); }
+body[data-curso] .lectura a { text-decoration-color: var(--color-spotify); }
+body[data-curso] .parrafo-transcripcion:is(:focus, .parrafo-activo) { background: var(--tinte-curso); box-shadow: 0 0 0 5px var(--tinte-curso); }
+body[data-curso] .reto textarea:focus { outline-color: var(--borde); }
+body[data-curso] .cuestionario label:not(.respuesta-correcta, .respuesta-incorrecta) { background: var(--marfil); }
+body[data-curso] .cuestionario label:not(.respuesta-correcta, .respuesta-incorrecta):hover { border-color: var(--borde); background: var(--tinte-curso); }
+body[data-curso] .practica-avance { background: linear-gradient(110deg, white 55%, var(--marfil)); }
+body[data-curso] :is(.practica-avance__pista, .practica-resultado__pista) { background: var(--borde); }
+body[data-curso] :is(.practica-avance__dato, .cuestionario .practica-resultado, .quiz-acciones button[type="button"]:hover) { background: var(--cobre-claro); }
+body[data-curso] .practica :is(.quiz-acciones button, .cuestionario input):focus-visible { outline-color: var(--color-spotify); }
+body[data-curso] .cuestionario fieldset.sin-respuesta { border-color: var(--color-spotify); }
+
+body[data-curso] .barra-clases a:hover { background: var(--tinte-curso); }
+body[data-curso] .barra-clases a:focus-visible { outline-color: var(--color-spotify); }
+body[data-curso] .barra-clases .barra-volver { color: var(--color-spotify); }
+body[data-curso] .barra-clases .barra-siguiente:hover { background: #a92e28; }

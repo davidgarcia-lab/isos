@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.6.2 de ISO/IEC 17025:2017 para evaluar incertidumbre en calibraciones.">
+    <title>Clase 77 · 7.6.2 Evaluación de la incertidumbre de medición | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 77</p>
+        <h1>7.6.2 Evaluación de la incertidumbre de medición</h1>
+        <p class="resumen">Aplica el apartado 7.6.2 de ISO/IEC 17025:2017 para evaluar incertidumbre en calibraciones.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>La incertidumbre se evalúa en todas las calibraciones.</li>
+                    <li>Las calibraciones internas también están incluidas.</li>
+                    <li>La evidencia se vincula con la actividad realizada.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para evaluar incertidumbre en calibraciones.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                
+                <p>¡Hola, hola comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”, el podcast donde explicamos la norma con alegría, precisión y ejemplos de la vida real del laboratorio. Hoy seguimos profundizando en la <strong>evaluación de la incertidumbre de medición</strong>, avanzando al siguiente requisito: el <strong>7.6.2</strong>, que es breve… pero contundente.</p>
+                <p>Exacto. Breve como un suspiro, pero tan importante como cualquier ecuación del GUM. Así que, como siempre, vamos a leer textualmente el requisito <strong>7.6.2</strong>:</p>
+                <p>│ <strong>7.6.2</strong> <em>Un laboratorio que realiza calibraciones, incluidas las de sus propios equipos, debe evaluar la incertidumbre de medición para todas las calibraciones.</em> │</p>
+                <p>Directito al grano. Aquí la norma no deja espacio para interpretaciones suaves: <strong>si un laboratorio realiza calibraciones, debe evaluar la incertidumbre en todas ellas</strong>. Y mira que dice “todas”, no “las más importantes”, ni “cuando el cliente lo pida”. TODAS.</p>
+                <p>Y aquí viene un detalle interesante que a veces se pasa por alto: el requisito incluye también <strong>las calibraciones de sus propios equipos</strong>. Es decir, si el laboratorio se calibra él mismo, no puede decir “como es interno, no hace falta incertidumbre”. No, no, no. La incertidumbre se calcula igual, porque esa calibración sirve de fundamento para otras mediciones.</p>
+                <p>Exactamente. Una calibración sin incertidumbre es como un mapa sin escala —puede indicar la dirección, pero no sirve para decisiones serias. La incertidumbre es lo que permite saber si el equipo es apto para el uso previsto, si cumple tolerancias, y si puede trabajar en rangos estrechos.</p>
+                <p>¿Y qué implica evaluar incertidumbre en calibraciones?</p>
+                <p>Significa considerar fuentes como:</p>
+                <p>- Incertidumbre del patrón utilizado (trazabilidad metrológica).<br>
+- Resolución del instrumento bajo calibración.<br>
+- Repetibilidad de las lecturas.<br>
+- Influencia de condiciones ambientales.<br>
+- Correcciones aplicadas.<br>
+- Deriva del equipo.<br>
+- Contribuciones de linealidad, histéresis o estabilidad.</p>
+                <p>Ejemplos prácticos para hacerlo más visual:</p>
+                <p>- <strong>Calibración de balanzas:</strong> incluir incertidumbre del peso patrón, variabilidad de repetición, corrección por empuje del aire y resolución de la balanza.<br>
+- <strong>Calibración de termómetros:</strong> considerar incertidumbre del baño térmico, deriva del sensor, repetibilidad y resolución.<br>
+- <strong>Calibración de multímetros:</strong> incluir incertidumbre del patrón eléctrico, efecto de temperatura, estabilidad del patrón interno y variabilidad de repetición.</p>
+                <p>En otras palabras, la incertidumbre no es un “extra bonito”, sino el componente clave que hace que la calibración sea realmente metrológica. Sin incertidumbre, el certificado no cumple los requisitos internacionales, especialmente ISO/IEC 17025 y la filosofía del GUM.</p>
+                <p>Consejos para una implementación impecable del 7.6.2:</p>
+                <p>- Utilicen <strong>formatos estandarizados de cálculo</strong> para cada magnitud (temperatura, masa, presión, electricidad…).<br>
+- Documenten cada contribución con datos reales del laboratorio.<br>
+- Mantengan actualizados los certificados de calibración de patrones.<br>
+- Capaciten al personal en modelación de incertidumbre y análisis de sensibilidad.<br>
+- Aseguren coherencia entre el método de calibración y el modelo matemático usado.</p>
+                <p>Y una nota experta: los organismos de acreditación ponen especial atención a la incertidumbre en calibración. Si el modelo está mal construido, si falta trazabilidad o si no hay justificación de contribuciones, la no conformidad es casi segura. Más vale hacerlo bien desde el principio.</p>
+                <p>Y cerramos este episodio con nuestra reflexión del día:</p>
+                <p><strong>“La calibración te dice cuánto mide un equipo; la incertidumbre te dice cuánta confianza puedes tener en esa medida.”</strong></p>
+                <p>Gracias por acompañarnos en “ISO diecisiete mil veinticinco en acción”. ¡Nos escuchamos en el próximo episodio, maestros de la metrología y guardianes de la incertidumbre!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Evaluar incertidumbre en calibraciones</h3>
+                <p>Un laboratorio calibra instrumentos de clientes y sus propios equipos.</p>
+                <ol>
+                    <li>Indica qué evidencia exigirías para una calibración interna.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Para qué calibraciones se evalúa la incertidumbre?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Solo las que se facturan.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Únicamente las externas.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Para todas, incluidas las de equipos propios.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué diferencia una calibración interna respecto a la exigencia?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Mantiene la misma obligación de evaluar incertidumbre.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Queda exenta por ser interna.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo se registra el nombre del operador.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué resultado necesita esa evaluación?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Solo el inventario anual.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Cada resultado de calibración pertinente.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Únicamente el plan comercial.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué falla si solo se considera el valor de referencia?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Se duplica automáticamente la incertidumbre.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> La calibración se vuelve una compra.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Pueden omitirse otras contribuciones significativas.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué evidencia demuestra cumplimiento?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Una evaluación asociada a cada calibración realizada.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Un folleto de un proveedor.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> La lista de instrumentos sin resultados.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="76.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="78.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>

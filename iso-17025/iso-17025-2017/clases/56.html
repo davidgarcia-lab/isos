@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplica el apartado 7.2.1.1 de ISO/IEC 17025:2017 para seleccionar métodos apropiados.">
+    <title>Clase 56 · 7.2.1.1 Selección y verificación de métodos | ISOS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/clase.css">
+    <link rel="stylesheet" href="../../../css/practica-general.css">
+    <link rel="stylesheet" href="../../../css/paletas-cursos.css">
+</head>
+
+<body data-curso="17025">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
+            <a class="marca" href="../../../index.html" aria-label="Normas ISOS, inicio">Normas ISOS</a>
+        </div>
+    </header>
+
+    <main>
+<div class="franja-curso">
+    <div class="contenedor">ISO/IEC 17025:2017</div>
+</div>
+<section class="encabezado-clase">
+    <div class="contenedor">
+        <p class="ruta">Capítulo 7 <span>·</span> Clase 56</p>
+        <h1>7.2.1.1 Selección y verificación de métodos</h1>
+        <p class="resumen">Aplica el apartado 7.2.1.1 de ISO/IEC 17025:2017 para seleccionar métodos apropiados.</p>
+    </div>
+</section>
+
+<section class="estudio">
+    <div class="contenedor estudio-grid">
+        <aside class="lateral">
+            <section class="ideas-clave">
+                <span class="rotulo">Ideas clave</span>
+                <ul>
+                    <li>Los métodos deben corresponder a cada actividad.</li>
+                    <li>Los procedimientos de incertidumbre se aplican cuando corresponde.</li>
+                    <li>Las técnicas estadísticas apoyan el análisis pertinente.</li>
+                </ul>
+            </section>
+            <nav class="indice">
+                <span>Contenido</span>
+                <a href="#objetivos">Objetivos</a>
+                <a href="#lectura">Lectura</a>
+                <a href="#practica">Práctica</a>
+            </nav>
+        </aside>
+
+        <article class="articulo">
+            <section class="objetivos" id="objetivos">
+                <span class="rotulo">Al terminar esta clase podrás</span>
+                <ul>
+                    <li>Explicar los criterios para seleccionar métodos apropiados.</li>
+                    <li>Aplicar esos criterios al caso de la clase.</li>
+                    <li>Justificar la decisión con evidencia pertinente.</li>
+                </ul>
+            </section>
+
+            <div class="texto-transcripcion lectura" id="lectura">
+                <header class="lectura-titulo">
+                    <span class="rotulo">Lectura principal</span>
+                    <p>Libreto del curso ISO/IEC 17025:2017.</p>
+                </header>
+                <iframe title="Audio del apartado 7.2.1.1 en Spotify" style="border:0;border-radius:12px" src="https://open.spotify.com/embed/episode/4sCvNJXT1oL5cwpXEuEuHr" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <p>¡Hola, hola, comunidad de la calidad! Bienvenidos a otro episodio de “ISO diecisiete mil veinticinco en acción”. Hoy seguimos navegando por el capítulo 7, “Apoyo”, pero ahora entramos a una parte crucial para cualquier laboratorio: cómo seleccionamos, verificamos y validamos los métodos. Y arrancamos con un requisito que es la columna vertebral de la confiabilidad técnica: <strong>7.2.1.1 Selección y verificación de métodos</strong>.</p>
+                <p>Así es. Y como siempre, vamos a leer <strong>textualmente el requisito</strong>, tal cual aparece, junto con su nota asociada. Prepárense porque aquí va:</p>
+                <p>│ <strong>7.2.1.1 El laboratorio debe usar métodos y procedimientos apropiados para todas las actividades de laboratorio y, cuando sea apropiado, para la evaluación de la incertidumbre de medición, así como también las técnicas estadísticas para el análisis de datos.</strong> │</p>
+                <p>│ <strong>NOTA: El término "método", como se usa en este documento, se puede considerar como sinónimo del término "procedimiento de medición", tal como se define en la Guía ISO/IEC 99.</strong> │</p>
+                <p>Este requisito es oro puro para el aseguramiento de la validez de los resultados. Lo que nos dice, en términos simples, es: “Laboratorio, no improvises. Usa métodos adecuados, reconocidos y técnicamente soportados”. Esto implica métodos normalizados (como ISO, ASTM, EPA), métodos validados internamente, o métodos del fabricante cuando corresponda.</p>
+                <p>Exacto. Y no se queda solo en “usar el método”, sino que también exige emplear <strong>técnicas estadísticas adecuadas</strong>. Esto incluye desde regresiones lineales en calibraciones, análisis de repetibilidad y reproducibilidad, control estadístico de procesos, hasta la famosa estimación de la incertidumbre.</p>
+                <p>Y ojo, que la nota también nos aclara un punto filosófico: cuando la norma dice “método”, en realidad está hablando del “procedimiento de medición”, tal como lo define el VIM (ISO/IEC 99). Esto es útil porque evita confusiones entre método como enfoque general y procedimiento como instrucciones detalladas. Aquí son equivalentes.</p>
+                <p>Vamos a comentar técnicamente. La selección de un método implica evaluar si ese método cumple con el propósito: ¿sirve para la matriz? ¿para el rango requerido? ¿para el límite de detección necesario? ¿es reconocido por entes regulatorios? Una mala selección puede provocar resultados sin trazabilidad, inválidos o simplemente inutilizables.</p>
+                <p>Ahora, la parte de la verificación del método es otro paso importante. Aunque uses un método estándar ISO o ASTM, debes demostrar que <strong>funciona en tu laboratorio</strong>, con tu personal, tu equipamiento y tus condiciones ambientales. Ejemplos típicos:</p>
+                <p>- Confirmar precisión y exactitud.<br>
+- Evaluar repetibilidad.<br>
+- Verificar límites de detección y cuantificación.<br>
+- Comparar resultados con materiales de referencia certificados.</p>
+                <p>Un ejemplo práctico: un laboratorio de aguas que empieza a usar el método APHA 4500-Cl⁻ para cloruros debe verificar que su espectrofotómetro es adecuado, que el rango cubre sus necesidades y que el personal obtiene resultados consistentes. Aunque el método sea “estándar”, no basta con adoptarlo; hay que demostrar su aptitud.</p>
+                <p>Otro ejemplo: un laboratorio de calibración que usa un procedimiento interno para calibrar termómetros digitales. Debe documentar el método, justificarlo técnicamente, y aplicar técnicas estadísticas para estimar la incertidumbre, como la propagación de errores, distribución t, componentes del modelo, etc.</p>
+                <p>Consejos para una eficaz implementación:</p>
+                <p>- Mantén un listado maestro de métodos y sus versiones.<br>
+- Asegúrate de que cada método tenga un responsable técnico.<br>
+- Documenta indicadores clave del desempeño del método: precisión, sesgo, incertidumbre, robustez.<br>
+- Si modificas un método estándar, debes justificarlo y verificarlo nuevamente.<br>
+- Capacita al personal en el método, no solo en el uso del equipo.</p>
+                <p>Importante: la estadística no es un accesorio, es parte del método. No basta con decir “lo aplicamos”; debe quedar evidencia: hojas de cálculo, informes de verificación, gráficas de control, evaluaciones de incertidumbre, etc. Todo eso demuestra competencia técnica.</p>
+                <p>Y un laboratorio que domina este requisito construye la base para la validez de todos sus resultados. En pocas palabras: sin métodos adecuados, no hay resultados confiables.</p>
+                <p>Y para cerrar este episodio, una frase motivadora para quienes están implementando este requisito: <strong>“Un método bien elegido y verificado no solo genera datos; genera confianza.”</strong></p>
+                <p>¡Nos escuchamos en el próximo episodio de “ISO diecisiete mil veinticinco en acción”!</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="practica" id="practica">
+    <div class="contenedor">
+        <header class="practica-titulo">
+            <span class="rotulo">Después de leer</span>
+            <h2>Practica para recordar</h2>
+            <p>Dos actividades breves para transformar la lectura en una acción concreta.</p>
+        </header>
+
+        <div class="practica-grid">
+            <article class="actividad reto">
+                <span class="actividad-tipo">Reto rápido · 5 minutos</span>
+                <h3>Seleccionar métodos apropiados</h3>
+                <p>Un laboratorio incorpora una actividad y debe elegir sus procedimientos.</p>
+                <ol>
+                    <li>Elige criterios para justificar la aptitud de un método para el servicio.</li>
+                </ol>
+                <label for="respuesta-reto">Escribe tu respuesta al reto</label>
+                <textarea id="respuesta-reto" rows="4" placeholder="Escribe una situación concreta..."></textarea>
+            </article>
+
+            <article class="actividad cuestionario">
+                <span class="actividad-tipo">Cuestionario · 5 preguntas</span>
+                <h3>Comprueba tu comprensión</h3>
+
+                <form id="quiz-form">
+                    <fieldset data-respuesta="c">
+                        <legend>1. ¿Qué debe usar para sus actividades?</legend>
+                        <label><input type="radio" name="pregunta-1" value="a"> Cualquier método disponible.</label>
+                        <label><input type="radio" name="pregunta-1" value="b"> Solo el procedimiento de compras.</label>
+                        <label><input type="radio" name="pregunta-1" value="c"> Métodos y procedimientos apropiados.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>2. ¿Qué se aplica cuando es pertinente?</legend>
+                        <label><input type="radio" name="pregunta-2" value="a"> Evaluación de incertidumbre y técnicas estadísticas para analizar datos.</label>
+                        <label><input type="radio" name="pregunta-2" value="b"> Una regla estadística idéntica en todos los casos.</label>
+                        <label><input type="radio" name="pregunta-2" value="c"> Solo el cálculo del precio.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="b">
+                        <legend>3. ¿Qué hace apropiado un método?</legend>
+                        <label><input type="radio" name="pregunta-3" value="a"> Que su documento sea corto.</label>
+                        <label><input type="radio" name="pregunta-3" value="b"> Su correspondencia con el propósito y requisitos técnicos.</label>
+                        <label><input type="radio" name="pregunta-3" value="c"> Que lo prefiera el proveedor.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="c">
+                        <legend>4. ¿Qué problema crea usar un método ajeno al propósito?</legend>
+                        <label><input type="radio" name="pregunta-4" value="a"> Aumenta automáticamente la comparabilidad.</label>
+                        <label><input type="radio" name="pregunta-4" value="b"> Elimina la necesidad de analizar datos.</label>
+                        <label><input type="radio" name="pregunta-4" value="c"> Puede producir resultados inadecuados para el uso previsto.</label>
+                    </fieldset>
+                    <fieldset data-respuesta="a">
+                        <legend>5. ¿Qué evidencia ayuda a justificar la elección?</legend>
+                        <label><input type="radio" name="pregunta-5" value="a"> Requisitos de la actividad comparados con la capacidad del método.</label>
+                        <label><input type="radio" name="pregunta-5" value="b"> Solo el nombre del archivo.</label>
+                        <label><input type="radio" name="pregunta-5" value="c"> El número de veces que se imprimió.</label>
+                    </fieldset>
+
+
+
+
+
+
+
+                    <div class="quiz-acciones">
+                        <button type="submit">Comprobar respuestas</button>
+                        <button type="button" id="quiz-reiniciar">Intentar de nuevo</button>
+                        <p id="quiz-resultado" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <nav class="barra-clases" aria-label="Navegación entre clases">
+        <a class="barra-volver" href="../curso-iso-17025-2017.html#capitulo-7"><span aria-hidden="true">←</span> Volver al curso</a>
+        <a href="55.html" rel="prev"><span aria-hidden="true">‹</span> Anterior</a>
+        <a class="barra-siguiente" href="57.html" rel="next">Siguiente <span aria-hidden="true">›</span></a>
+    </nav>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <span>Normas ISOS</span>
+            <p>Aprender a implementar</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/transcripcion.js"></script>
+    <script src="../../../js/practica-general.js"></script>
+</body>
+</html>
